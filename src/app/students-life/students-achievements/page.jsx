@@ -91,12 +91,12 @@ const StudentsAchievements = () => {
                   </div>
 
                   <div className="flex flex-col flex-grow px-2">
-                    <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-[#4239c4] transition-colors line-clamp-2 leading-[1.4]">
+                    <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-brandPurple transition-colors line-clamp-2 leading-[1.4]">
                       {event.title}
                     </h3>
                     <Button
                       variant="ghost"
-                      className="w-fit p-0 h-auto text-gray-400 hover:text-[#4239c4] hover:bg-transparent font-medium group/btn flex items-center mt-3 text-sm transition-colors"
+                      className="w-fit p-0 h-auto text-gray-400 hover:text-brandPurple hover:bg-transparent font-medium group/btn flex items-center mt-3 text-sm transition-colors"
                       onClick={() => handleImageClick(event)}
                     >
                       View More

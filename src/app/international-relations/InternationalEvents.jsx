@@ -92,10 +92,10 @@ const EventCard = ({ event }) => {
           </div>
 
           <div className="flex flex-col flex-grow px-2">
-            <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-[#4239c4] transition-colors line-clamp-2 leading-[1.4]">
+            <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-brandPurple transition-colors line-clamp-2 leading-[1.4]">
               {event.title}
             </h3>
-            <span className="w-fit text-gray-400 group-hover:text-[#4239c4] font-medium flex items-center mt-3 text-sm transition-colors">
+            <span className="w-fit text-gray-400 group-hover:text-brandPurple font-medium flex items-center mt-3 text-sm transition-colors">
               View More
               <ChevronRight className="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" />
             </span>

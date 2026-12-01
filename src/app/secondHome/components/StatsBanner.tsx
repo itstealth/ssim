@@ -23,7 +23,7 @@ export default function StatsBanner() {
         >
           <div className="absolute inset-x-1/2 top-0 h-24 w-24 -translate-x-1/2 rounded-full bg-purple-400/10 blur-2xl" />
           <span className="font-playfair text-[42px] font-extrabold leading-none block mb-[6px]">
-            <span className="text-slate-900">{s.num}</span><sup className="text-[22px] text-[#1B50EC]">{s.sup}</sup>
+            <span className="text-slate-900">{s.num}</span><sup className="text-[22px] text-brandPurple">{s.sup}</sup>
           </span>
           <p className="text-[11.5px] text-purple-700 uppercase tracking-[0.6px] font-semibold">{s.label}</p>
         </div>

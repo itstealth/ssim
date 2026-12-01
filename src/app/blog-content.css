@@ -93,7 +93,7 @@
 }
 
 .ProseMirror a:hover {
-  color: #2563eb;
+  color: #400F60;
 }
 
 .ProseMirror sup {
@@ -350,7 +350,7 @@
 .blog-content a[href*="/documents/"] {
   @apply inline-flex items-center gap-2 px-4 py-3 my-4;
   @apply bg-brandPurple border-2 border-[#1B50EC] rounded-lg;
-  @apply text-blue font-semibold no-underline;
+  @apply text-brandPurple font-semibold no-underline;
   @apply transition-all duration-200;
   @apply hover:opacity-90 hover:border-[#1B50EC] hover:shadow-md;
 }
@@ -767,21 +767,21 @@
 
 .blog-content h1,
 .blog-content .prose h1 {
-  @apply text-4xl sm:text-5xl font-bold text-mainBlue leading-tight;
+  @apply text-4xl sm:text-5xl font-bold text-brandPurple leading-tight;
   @apply mt-12 mb-6;
   @apply tracking-tight;
 }
 
 .blog-content h2,
 .blog-content .prose h2 {
-  @apply text-3xl sm:text-4xl font-bold text-mainBlue leading-tight;
+  @apply text-3xl sm:text-4xl font-bold text-brandPurple leading-tight;
   @apply mt-10 mb-5;
   @apply tracking-tight;
 }
 
 .blog-content h3,
 .blog-content .prose h3 {
-  @apply text-2xl sm:text-3xl font-bold text-mainBlue leading-snug;
+  @apply text-2xl sm:text-3xl font-bold text-brandPurple leading-snug;
   @apply mt-8 mb-4;
   @apply tracking-tight;
 }
@@ -914,7 +914,7 @@
 .blog-content .ez-toc-title {
   font-size: 1.25rem !important;
   font-weight: 700 !important;
-  color: #002F87 !important;
+  color: #400F60 !important;
   margin: 0 !important;
 }
 
@@ -933,8 +933,8 @@
 }
 
 .blog-content .ez-toc-title-toggle svg {
-  fill: #002F87 !important;
-  color: #002F87 !important;
+  fill: #400F60 !important;
+  color: #400F60 !important;
 }
 
 .blog-content ul.ez-toc-list {
@@ -986,7 +986,7 @@
 }
 
 .blog-content .ez-toc-link:hover {
-  color: #002F87 !important;
+  color: #400F60 !important;
   transform: translateX(6px) !important;
 }
 
@@ -995,7 +995,7 @@
 }
 
 .blog-content .ez-toc-link:visited:hover {
-  color: #002F87 !important;
+  color: #400F60 !important;
 }
 
 .sidebar-toc-only #ez-toc-container {

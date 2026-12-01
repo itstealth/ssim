@@ -21,7 +21,7 @@ export default function LatestBlogsAndEvents() {
       <Container className="!pb-20">
         <Heading
           title="Explore Latest Blogs"
-          titleClassName="lg:font-extrabold font-bold text-mainBlue"
+          titleClassName="lg:font-extrabold font-bold text-brandPurple"
           className="w-full text-center sm:col-span-4 "
         />
 

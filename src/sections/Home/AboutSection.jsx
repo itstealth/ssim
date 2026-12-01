@@ -97,7 +97,7 @@ const AnimatedCounter = ({ value, shouldStart, delay = 0 }) => {
   );
 
   return (
-    <span className="text-3xl font-bold text-mainBlue">
+    <span className="text-3xl font-bold text-brandPurple">
       {formatValue(value, animatedValue)}
     </span>
   );
@@ -249,7 +249,7 @@ export default function AboutSection() {
               variants={fadeIn}
             >
               <div className="space-y-4">
-                <h3 className="text-xl md:text-2xl font-medium text-mainBlue mb-2 border-0">
+                <h3 className="text-xl md:text-2xl font-medium text-brandPurple mb-2 border-0">
                   About SSIM
                 </h3>
                 <WordPullUp

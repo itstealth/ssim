@@ -596,7 +596,7 @@ export default function BlogDetail({ initialPost }) {
           <article className="space-y-8">
             <div className="space-y-6">
               <h1
-                className="text-3xl sm:text-5xl font-bold text-mainBlue leading-tight"
+                className="text-3xl sm:text-5xl font-bold text-brandPurple leading-tight"
                 dangerouslySetInnerHTML={{ __html: blog.title }}
               />
 
@@ -653,7 +653,7 @@ export default function BlogDetail({ initialPost }) {
                     <button
                       type="button"
                       onClick={() => setIsMobileTocOpen((prev) => !prev)}
-                      className="w-full flex items-center justify-between font-bold text-mainBlue text-base focus:outline-none cursor-pointer"
+                      className="w-full flex items-center justify-between font-bold text-brandPurple text-base focus:outline-none cursor-pointer"
                       aria-expanded={isMobileTocOpen}
                     >
                       <span className="flex items-center gap-2">

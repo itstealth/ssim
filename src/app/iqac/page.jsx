@@ -157,7 +157,7 @@ export default function IQAC() {
             <section className="bg-white rounded-xl shadow p-6">
               <div className="flex items-center gap-2 mb-2">
                 <Info className="h-5 min-w-5 text-red-500" />
-                <h2 className="text-2xl font-bold text-mainBlue">
+                <h2 className="text-2xl font-bold text-brandPurple">
                   The Primary Aim of IQAC
                 </h2>
               </div>
@@ -179,7 +179,7 @@ export default function IQAC() {
             <section className="bg-white rounded-xl shadow p-6">
               <div className="flex items-center gap-2 mb-2">
                 <Shield className="h-5 min-w-5 text-red-500" />
-                <h2 className="text-2xl font-bold text-mainBlue">
+                <h2 className="text-2xl font-bold text-brandPurple">
                   Quality Policy
                 </h2>
               </div>
@@ -194,7 +194,7 @@ export default function IQAC() {
             <section className="bg-white rounded-xl shadow p-6">
               <div className="flex items-center gap-2 mb-2">
                 <Users className="h-5 min-w-5 text-red-500" />
-                <h2 className="text-2xl font-bold text-mainBlue">
+                <h2 className="text-2xl font-bold text-brandPurple">
                   Composition of the IQAC
                 </h2>
               </div>
@@ -253,7 +253,7 @@ export default function IQAC() {
             <section className="bg-white rounded-xl shadow p-6">
               <div className="flex items-center gap-2 mb-2">
                 <ClipboardList className="h-5 min-w-5 text-red-500" />
-                <h2 className="text-2xl font-bold text-mainBlue">Functions</h2>
+                <h2 className="text-2xl font-bold text-brandPurple">Functions</h2>
               </div>
               <hr className="mb-3 border-t-2 border-gray-200 ml-1" />
               <p className="text-slate-700 mb-4">
@@ -412,7 +412,7 @@ export default function IQAC() {
                       className="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100 transition-colors"
                     >
                       <Calendar className="h-4 w-4 text-red-500" />
-                      <span className="text-sm text-mainBlue font-medium">
+                      <span className="text-sm text-brandPurple font-medium">
                         AICTE {item.year}
                       </span>
                     </Link>
@@ -436,7 +436,7 @@ export default function IQAC() {
                         }`}
                       >
                         <Calendar className="h-4 w-4 text-red-500" />
-                        <span className="text-sm text-mainBlue font-medium">
+                        <span className="text-sm text-brandPurple font-medium">
                           AICTE {item.year}
                         </span>
                       </Link>
@@ -513,7 +513,7 @@ export default function IQAC() {
                       className="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100  transition-colors"
                     >
                       <Shield className="h-4 min-w-4 text-red-500" />
-                      <span className="text-sm text-mainBlue font-medium">
+                      <span className="text-sm text-brandPurple font-medium">
                         {item.name}
                       </span>
                     </Link>
@@ -565,7 +565,7 @@ export default function IQAC() {
                       className="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100  transition-colors"
                     >
                       <FileText className="h-4 w-4 text-red-500" />
-                      <span className="text-sm text-mainBlue font-medium">
+                      <span className="text-sm text-brandPurple font-medium">
                         {item.name}
                       </span>
                     </Link>
@@ -633,7 +633,7 @@ export default function IQAC() {
                       className="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100 transition-colors"
                     >
                       <FileText className="h-4 w-4 text-red-500" />
-                      <span className="text-sm text-mainBlue font-medium">
+                      <span className="text-sm text-brandPurple font-medium">
                         {item.name}
                       </span>
                     </Link>
@@ -672,7 +672,7 @@ export default function IQAC() {
                       className="flex items-center gap-2 p-2 rounded-lg hover:bg-slate-100 transition-colors"
                     >
                       <FileText className="h-4 w-4 text-red-500" />
-                      <span className="text-sm text-mainBlue font-medium">
+                      <span className="text-sm text-brandPurple font-medium">
                         {item.name}
                       </span>
                     </Link>
@@ -695,7 +695,7 @@ export default function IQAC() {
                   className="flex items-center justify-center gap-2 w-full p-3 bg-slate-100 rounded-lg hover:bg-slate-200 transition-colors"
                 >
                   <FileText className="h-5 w-5 text-red-500" />
-                  <span className="font-medium text-mainBlue">
+                  <span className="font-medium text-brandPurple">
                     View Disclosure Document
                   </span>
                 </Link>

@@ -293,13 +293,13 @@ export default function FPMScholarships() {
                 <Table>
                   <TableHeader>
                     <TableRow className="bg-purple-100">
-                      <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">
+                      <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">
                         Category
                       </TableHead>
-                      <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">
+                      <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">
                         Details
                       </TableHead>
-                      <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">
+                      <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">
                         Amount
                       </TableHead>
                     </TableRow>
@@ -346,7 +346,7 @@ export default function FPMScholarships() {
                       <TableCell className="text-black text-lg font-semibold">
                         Acceptance Fee + Security Deposit
                       </TableCell>
-                      <TableCell className="text-[#002f87] font-bold text-xl">
+                      <TableCell className="text-brandPurple font-bold text-xl">
                         ₹70,000
                       </TableCell>
                     </TableRow>

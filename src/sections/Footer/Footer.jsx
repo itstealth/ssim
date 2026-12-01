@@ -194,7 +194,7 @@ export default function Footer() {
                     className="group flex items-start gap-3 text-sm text-navy transition-colors hover:text-primary"
                   >
                     <span className="mt-0.5 rounded-full bg-white/80 p-2 shadow-sm ring-1 ring-purple-100">
-                      <item.icon className="h-4 w-4 text-mainBlue" />
+                      <item.icon className="h-4 w-4 text-brandPurple" />
                     </span>
                     <span className="leading-6">{item.value}</span>
                   </a>
@@ -218,7 +218,7 @@ export default function Footer() {
           <div className="lg:col-span-9 grid grid-cols-1 md:grid-cols-4 gap-8">
             {footerSections.map((section) => (
               <div key={section.label} className="space-y-6">
-                <h3 className="text-lg font-semibold text-mainBlue tracking-wide">
+                <h3 className="text-lg font-semibold text-brandPurple tracking-wide">
                   {section.label}
                 </h3>
                 <ul className="space-y-3 text-base">
@@ -255,7 +255,7 @@ export default function Footer() {
         {/* <div className="mt-12 p-6 bg-white/50 backdrop-blur-sm rounded-xl border border-purple-100 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-8">
-              <h3 className="text-xl font-semibold text-mainBlue mb-2">Stay Updated with SSIM</h3>
+              <h3 className="text-xl font-semibold text-brandPurple mb-2">Stay Updated with SSIM</h3>
               <p className="text-navy/80">
               Stay updated with our latest news and events
               </p>
@@ -279,11 +279,11 @@ export default function Footer() {
         <hr className="my-12 h-px border-0 bg-navy" />
 
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4 text-base text-muted-foreground">
-          <p className="text-mainBlue">
+          <p className="text-brandPurple">
             Copyright © SSIM {new Date().getFullYear()}
           </p>
-          <span className="hidden sm:block text-mainBlue">|</span>
-          <p className="text-mainBlue">
+          <span className="hidden sm:block text-brandPurple">|</span>
+          <p className="text-brandPurple">
             Designed & Developed By{" "}
             <a
               href="https://www.stealthdigital.in/"
@@ -301,7 +301,7 @@ export default function Footer() {
                 e.preventDefault();
                 scrollToTop();
               }}
-              className="hover:text-primary text-mainBlue transition-colors"
+              className="hover:text-primary text-brandPurple transition-colors"
             >
               Privacy Policy
             </Link>
@@ -311,7 +311,7 @@ export default function Footer() {
                 e.preventDefault();
                 scrollToTop();
               }}
-              className="hover:text-primary text-mainBlue transition-colors"
+              className="hover:text-primary text-brandPurple transition-colors"
             >
               Terms of Service
             </Link>

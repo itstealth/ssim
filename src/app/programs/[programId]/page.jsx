@@ -180,7 +180,7 @@ const ProgramComparison = ({ programs }) => {
 
   return (
     <div>
-      <h2 className="text-3xl font-bold mb-6 text-mainBlue">
+      <h2 className="text-3xl font-bold mb-6 text-brandPurple">
         Program Comparison
       </h2>
       <Table>
@@ -325,7 +325,7 @@ const ManagerialCompetency = ({ managerialCompetency }) => {
                   <DialogTrigger asChild>
                     <Button
                       variant="link"
-                      className="text-mainBlue bg-white p-0 h-auto absolute right-0 bottom-0 bg-gradient-to-l from-white via-white to-transparent pl-4"
+                      className="text-brandPurple bg-white p-0 h-auto absolute right-0 bottom-0 bg-gradient-to-l from-white via-white to-transparent pl-4"
                     >
                       Read More
                     </Button>
@@ -368,8 +368,8 @@ const Differentiators = ({ differentiators, programId }) => {
             programId === "fpm/efpm") && (
             <div className="mb-8">
               <div className="rounded-2xl border border-mainBlue bg-purple-50/40 shadow-md p-6 md:p-8">
-                <h4 className="text-xl md:text-2xl text-mainBlue font-extrabold flex items-center gap-2 mb-3">
-                  <Briefcase className="w-7 h-7 text-mainBlue mr-1" /> Financial
+                <h4 className="text-xl md:text-2xl text-brandPurple font-extrabold flex items-center gap-2 mb-3">
+                  <Briefcase className="w-7 h-7 text-brandPurple mr-1" /> Financial
                   Support (Full-time Researchers & Freshers)
                 </h4>
                 <ul className="list-inside list-disc text-base space-y-2 mb-4 pl-2 md:pl-5">
@@ -382,19 +382,19 @@ const Differentiators = ({ differentiators, programId }) => {
                     <span className="font-medium">Monthly Stipend:</span>
                     <ul className="list-inside list-[circle] ml-6 space-y-1">
                       <li>
-                        <span className="text-mainBlue font-semibold">
+                        <span className="text-brandPurple font-semibold">
                           Year 1:
                         </span>{" "}
                         ₹20,000/month
                       </li>
                       <li>
-                        <span className="text-mainBlue font-semibold">
+                        <span className="text-brandPurple font-semibold">
                           Year 2:
                         </span>{" "}
                         ₹25,000/month
                       </li>
                       <li>
-                        <span className="text-mainBlue font-semibold">
+                        <span className="text-brandPurple font-semibold">
                           Year 3:
                         </span>{" "}
                         ₹30,000/month
@@ -509,7 +509,7 @@ const ProgramContentSection = ({ section }) => {
           {section.stats.map((stat, index) => (
             <Card key={index} className="overflow-hidden">
               <CardContent className="p-5">
-                <p className="text-2xl font-bold text-mainBlue">
+                <p className="text-2xl font-bold text-brandPurple">
                   {stat.value}
                 </p>
                 <p className="text-sm font-medium text-gray-700 mt-1">
@@ -608,7 +608,7 @@ const PEOSection = ({ peo }) => {
               <TableBody>
                 {peo.peoStatements.map((item, index) => (
                   <TableRow key={index}>
-                    <TableCell className="font-medium text-mainBlue whitespace-nowrap align-top">
+                    <TableCell className="font-medium text-brandPurple whitespace-nowrap align-top">
                       {item.no}
                     </TableCell>
                     <TableCell className="font-medium align-top">
@@ -639,7 +639,7 @@ const PEOSection = ({ peo }) => {
               <TableBody>
                 {peo.programOutcomes.map((item, index) => (
                   <TableRow key={index}>
-                    <TableCell className="font-medium text-mainBlue whitespace-nowrap align-top">
+                    <TableCell className="font-medium text-brandPurple whitespace-nowrap align-top">
                       {item.no}
                     </TableCell>
                     <TableCell>{item.statement}</TableCell>
@@ -670,7 +670,7 @@ const PEOSection = ({ peo }) => {
               <TableBody>
                 {peo.programSpecificOutcomes.map((item, index) => (
                   <TableRow key={index}>
-                    <TableCell className="font-medium text-mainBlue whitespace-nowrap align-top">
+                    <TableCell className="font-medium text-brandPurple whitespace-nowrap align-top">
                       {item.no}
                     </TableCell>
                     <TableCell>{item.statement}</TableCell>

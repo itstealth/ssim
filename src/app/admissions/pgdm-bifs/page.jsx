@@ -322,7 +322,7 @@ const Overview = () => (
       through various savings and investment avenues.
     </p>
 
-    <h3 className="font-bold text-mainBlue text-2xl">Curriculum Structure</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Curriculum Structure</h3>
     <p className="text-gray-700 text-lg">
       The program follows a comprehensive two-year structure:
     </p>
@@ -342,7 +342,7 @@ const Overview = () => (
       </li>
     </ul>
 
-    <h3 className="font-bold text-mainBlue text-2xl">Program Highlights</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Program Highlights</h3>
     <div className="grid md:grid-cols-3 !my-8 gap-6 h-full">
       {[
         {
@@ -392,7 +392,7 @@ const Overview = () => (
         >
           <div className="absolute inset-0 bg-gradient-to-b from-primary/10 to-primary/5 rounded-lg -z-10 opacity-0 group-hover:opacity-100 transition-opacity" />
           <div className="p-6 rounded-lg hover:scale-105 transition-all duration-300 border space-y-4 h-full">
-            <item.icon className="w-8 h-8 text-mainBlue" />
+            <item.icon className="w-8 h-8 text-brandPurple" />
             <h3 className="font-semibold text-red-600 text-xl">{item.title}</h3>
             <p className="text-gray-700">{item.description}</p>
           </div>
@@ -400,7 +400,7 @@ const Overview = () => (
       ))}
     </div>
 
-    <h3 className="font-bold text-mainBlue text-2xl mt-8">
+    <h3 className="font-bold text-brandPurple text-2xl mt-8">
       Career Opportunities
     </h3>
     <p className="text-gray-700 text-lg">
@@ -442,7 +442,7 @@ const Process = () => (
           {item.step}
         </div>
         <div className="space-y-2">
-          <h3 className="text-2xl font-semibold text-mainBlue">{item.title}</h3>
+          <h3 className="text-2xl font-semibold text-brandPurple">{item.title}</h3>
           {/* <p className="text-xl font-semibold text-gray-700">
             {item.description}
           </p> */}
@@ -466,7 +466,7 @@ const Fees = () => (
   <div className="space-y-8">
     <Card className="border-none shadow-none">
       <CardHeader>
-        <CardTitle className="text-3xl text-[#002f87]">
+        <CardTitle className="text-3xl text-brandPurple">
           Fee Structure (Batch 2027-29)
         </CardTitle>
         <CardDescription className="text-lg text-red-600 font-semibold">
@@ -476,17 +476,17 @@ const Fees = () => (
       <CardContent className="space-y-6">
         {/* Regular Fee Structure */}
         <div>
-          <h3 className="text-xl font-semibold mb-4 text-[#002f87]">
+          <h3 className="text-xl font-semibold mb-4 text-brandPurple">
             Regular Fee Structure
           </h3>
           <div className="rounded-lg overflow-hidden border">
-            <Table>
+            <Table className="table-fixed">
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-[250px] bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Payment Type
                   </TableHead>
-                  <TableHead className="bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Amount
                   </TableHead>
                 </TableRow>
@@ -523,17 +523,17 @@ const Fees = () => (
 
         {/* Transport Fee Structure */}
         <div>
-          <h3 className="text-xl font-semibold mb-4 text-[#002f87]">
+          <h3 className="text-xl font-semibold mb-4 text-brandPurple">
             Transportation Charges
           </h3>
           <div className="rounded-lg overflow-hidden border">
-            <Table>
+            <Table className="table-fixed">
               <TableHeader>
                 <TableRow>
-                  <TableHead className="bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Distance
                   </TableHead>
-                  <TableHead className="bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Amount (Per Annum)
                   </TableHead>
                 </TableRow>
@@ -556,17 +556,17 @@ const Fees = () => (
 
         {/* Hostel Fee Structure */}
         <div>
-          <h3 className="text-xl font-semibold mb-4 text-[#002f87]">
+          <h3 className="text-xl font-semibold mb-4 text-brandPurple">
             Hostel Fee (Accommodation and Food)
           </h3>
           <div className="rounded-lg overflow-hidden border">
-            <Table>
+            <Table className="table-fixed">
               <TableHeader>
                 <TableRow>
-                  <TableHead className="bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Room Type
                   </TableHead>
-                  <TableHead className="bg-brandPurple text-white text-lg">
+                  <TableHead className="w-1/2 bg-brandPurple text-white text-lg">
                     Fee Per Annum
                   </TableHead>
                 </TableRow>
@@ -629,7 +629,7 @@ const Fees = () => (
 const Dates = () => (
   <Card className="border-none shadow-none">
     <CardHeader>
-      <CardTitle className="text-3xl text-mainBlue">Important Dates</CardTitle>
+      <CardTitle className="text-3xl text-brandPurple">Important Dates</CardTitle>
       <CardDescription className="text-lg text-red-600">
         Mark these key dates in your calendar
       </CardDescription>
@@ -647,7 +647,7 @@ const Dates = () => (
             <time className="text-sm text-red-600 font-semibold">
               {item.date}
             </time>
-            <h3 className="text-lg font-semibold text-mainBlue mt-2">
+            <h3 className="text-lg font-semibold text-brandPurple mt-2">
               {item.event}
             </h3>
             <p className="text-gray-700 text-lg mt-1">{item.description}</p>
@@ -832,7 +832,7 @@ const PGDMBIFS = () => {
                           ?.icon,
                         { className: "w-8 h-8 text-red-600" }
                       )}
-                    <h2 className="text-3xl text-mainBlue font-bold">
+                    <h2 className="text-3xl text-brandPurple font-bold">
                       {
                         navigationSections.find((s) => s.id === activeSection)
                           ?.label

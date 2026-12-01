@@ -202,7 +202,7 @@ const AddingValues = () => {
             <a
               key={item.title}
               href={`#${toHashName(item.title)}`}
-              className="pb-2 text-sm md:text-base text-gray-500 hover:text-mainBlue transition-colors"
+              className="pb-2 text-sm md:text-base text-gray-500 hover:text-brandPurple transition-colors"
             >
               {item.title}
             </a>
@@ -238,7 +238,7 @@ const AddingValues = () => {
                 {item.points.map((point) => (
                   <li key={point} className="flex items-start">
                     <svg
-                      className="w-5 h-5 text-mainBlue mr-2 flex-shrink-0"
+                      className="w-5 h-5 text-brandPurple mr-2 flex-shrink-0"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"

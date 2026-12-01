@@ -101,7 +101,7 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="text-center mb-12">
-          <span className="inline-flex items-center rounded-full bg-brandPurple/10 px-4 py-1 text-[12px] font-bold uppercase tracking-[0.14em] text-[#002f87]">
+          <span className="inline-flex items-center rounded-full bg-brandPurple/10 px-4 py-1 text-[12px] font-bold uppercase tracking-[0.14em] text-brandPurple">
             Alumni Testimonials
           </span>
           <h2 className="mt-4 font-playfair text-[clamp(2rem,4vw,3.6rem)] leading-tight text-[#101a3a]">

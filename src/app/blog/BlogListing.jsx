@@ -217,7 +217,7 @@ function BlogContent({ initialPosts }) {
                         {/* Content container */}
                         <div className="md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
                           <h3
-                            className="text-2xl md:text-3xl font-bold mb-4 group-hover:text-mainBlue transition-colors duration-300 line-clamp-2"
+                            className="text-2xl md:text-3xl font-bold mb-4 group-hover:text-brandPurple transition-colors duration-300 line-clamp-2"
                             dangerouslySetInnerHTML={{ __html: post.title }}
                           />
 

@@ -275,7 +275,7 @@ function FacultySummarySidebar({ member }) {
   return (
     <div className="hidden lg:block lg:sticky lg:top-24">
       <div className="rounded-2xl bg-white ring-1 ring-gray-100 overflow-hidden">
-        <div className="relative aspect-[16/12] overflow-hidden">
+        <div className="relative aspect-[4/5] overflow-hidden bg-gray-50">
           <img
             src={member.image || "/placeholder.svg"}
             alt={member.name}

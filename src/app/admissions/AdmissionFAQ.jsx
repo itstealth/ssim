@@ -15,7 +15,7 @@ export default function AdmissionFAQ({ faqs }) {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-2xl font-bold text-mainBlue mb-6">
+      <h3 className="text-2xl font-bold text-brandPurple mb-6">
         Frequently Asked Questions
       </h3>
       <div className="space-y-3">

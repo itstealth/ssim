@@ -69,7 +69,7 @@ export default function VisionMission() {
                 </div>
                 <div className="relative bg-gradient-to-br from-purple-50 via-purple-100/50 to-purple-50 rounded-2xl p-6 md:p-8 border-2 border-purple-200/50 shadow-lg hover:shadow-xl transition-shadow duration-300">
                   <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-brandPurple/5 to-transparent rounded-2xl"></div>
-                  <p className="relative text-mainBlue text-lg sm:text-xl md:text-2xl font-semibold leading-relaxed text-center lg:text-left italic">
+                  <p className="relative text-brandPurple text-lg sm:text-xl md:text-2xl font-semibold leading-relaxed text-center lg:text-left italic">
                     "To be a Premier Management Institute significantly contributing to Corporate World and Society."
                   </p>
                   <div className="absolute -top-2 -right-2 w-16 h-16 bg-purple-500/10 rounded-full blur-2xl"></div>
@@ -89,7 +89,7 @@ export default function VisionMission() {
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
                       <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
-                        <span className="text-mainBlue group-hover:text-white font-bold text-lg">1</span>
+                        <span className="text-brandPurple group-hover:text-white font-bold text-lg">1</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
                         To disseminate management knowledge through focused educational programmes.
@@ -99,7 +99,7 @@ export default function VisionMission() {
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
                       <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
-                        <span className="text-mainBlue group-hover:text-white font-bold text-lg">2</span>
+                        <span className="text-brandPurple group-hover:text-white font-bold text-lg">2</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
                         To contribute to management knowledge through extension and research activities.
@@ -109,7 +109,7 @@ export default function VisionMission() {
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
                       <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
-                        <span className="text-mainBlue group-hover:text-white font-bold text-lg">3</span>
+                        <span className="text-brandPurple group-hover:text-white font-bold text-lg">3</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
                         To develop responsible management graduates through ethics-based education.
@@ -119,7 +119,7 @@ export default function VisionMission() {
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
                       <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
-                        <span className="text-mainBlue group-hover:text-white font-bold text-lg">4</span>
+                        <span className="text-brandPurple group-hover:text-white font-bold text-lg">4</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
                         To promote the culture of critical, innovative thinking and social entrepreneurship.
@@ -180,7 +180,7 @@ export default function VisionMission() {
                     <div className="w-12 h-12 rounded-xl bg-purple-100 group-hover:bg-brandPurple flex items-center justify-center text-2xl transition-colors duration-300">
                       {icon}
                     </div>
-                    <h3 className="text-base md:text-lg font-semibold text-zinc-800 group-hover:text-mainBlue transition-colors duration-300 leading-snug">
+                    <h3 className="text-base md:text-lg font-semibold text-zinc-800 group-hover:text-brandPurple transition-colors duration-300 leading-snug">
                       {title}
                     </h3>
                     <p className="text-sm md:text-base text-zinc-500 leading-relaxed">

@@ -390,11 +390,11 @@ const KeyThematicAreas2027 = () => {
 
   return (
     <div id="key-thematic-areas" className="space-y-4">
-      <h3 className="font-bold text-mainBlue text-2xl">Key Thematic Areas</h3>
+      <h3 className="font-bold text-brandPurple text-2xl">Key Thematic Areas</h3>
       <p className="text-gray-700">The conference welcomes research and discussion across these connected themes:</p>
       <div className="flex flex-wrap gap-3">
         {themes.map((theme) => (
-          <span key={theme} className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-medium text-mainBlue">
+          <span key={theme} className="rounded-full border border-purple-200 bg-purple-50 px-4 py-2 font-medium text-brandPurple">
             {theme}
           </span>
         ))}
@@ -430,32 +430,32 @@ const ConferenceHighlights2027 = () => {
     ["Networking & Collaboration", "Build research collaborations, institutional partnerships, and interdisciplinary connections."],
     ["Future Research Agenda", "Identify emerging research questions, methods, and new directions in management scholarship."],
   ];
-  return <div className="space-y-5"><h3 className="font-bold text-mainBlue text-2xl">Conference Highlights</h3><div className="grid gap-4 md:grid-cols-2">{highlights.map(([title, description]) => <Card key={title} className="border-purple-100 bg-purple-50/60"><CardHeader className="pb-2"><CardTitle className="text-lg text-mainBlue">{title}</CardTitle></CardHeader><CardContent className="text-gray-700">{description}</CardContent></Card>)}</div></div>;
+  return <div className="space-y-5"><h3 className="font-bold text-brandPurple text-2xl">Conference Highlights</h3><div className="grid gap-4 md:grid-cols-2">{highlights.map(([title, description]) => <Card key={title} className="border-purple-100 bg-purple-50/60"><CardHeader className="pb-2"><CardTitle className="text-lg text-brandPurple">{title}</CardTitle></CardHeader><CardContent className="text-gray-700">{description}</CardContent></Card>)}</div></div>;
 };
 
 const WhyParticipate2027 = () => {
   const items = [["Research", "Present your work and receive feedback on contemporary research."], ["Learn", "Explore emerging AI tools, technologies, and research methodologies."], ["Publish", "Learn about potential publication pathways for selected papers."], ["Connect", "Build national and international academic and industry networks."], ["Collaborate", "Find opportunities for joint research, projects, and institutional partnerships."]];
-  return <div className="space-y-5"><h3 className="font-bold text-mainBlue text-2xl">Why Participate?</h3><div className="grid gap-4 sm:grid-cols-2">{items.map(([title, body]) => <div key={title} className="rounded-lg border bg-white p-4 shadow-sm"><h4 className="font-bold text-red-600">{title}</h4><p className="mt-1 text-gray-700">{body}</p></div>)}</div></div>;
+  return <div className="space-y-5"><h3 className="font-bold text-brandPurple text-2xl">Why Participate?</h3><div className="grid gap-4 sm:grid-cols-2">{items.map(([title, body]) => <div key={title} className="rounded-lg border bg-white p-4 shadow-sm"><h4 className="font-bold text-red-600">{title}</h4><p className="mt-1 text-gray-700">{body}</p></div>)}</div></div>;
 };
 
 const WhoCanParticipate2027 = () => {
   const participants = ["Academicians", "Researchers", "Doctoral Scholars", "Research Fellows", "Industry Professionals", "Corporate Leaders", "Entrepreneurs", "Start-up Founders", "Policymakers", "Management Students", "International Researchers", "Research Institutions"];
-  return <div className="space-y-5"><h3 className="font-bold text-mainBlue text-2xl">Who Can Participate?</h3><p className="text-gray-700">The conference welcomes contributions and participation from:</p><ul className="grid list-disc gap-x-8 gap-y-2 pl-6 text-gray-700 sm:grid-cols-2">{participants.map((person) => <li key={person}>{person}</li>)}</ul></div>;
+  return <div className="space-y-5"><h3 className="font-bold text-brandPurple text-2xl">Who Can Participate?</h3><p className="text-gray-700">The conference welcomes contributions and participation from:</p><ul className="grid list-disc gap-x-8 gap-y-2 pl-6 text-gray-700 sm:grid-cols-2">{participants.map((person) => <li key={person}>{person}</li>)}</ul></div>;
 };
 
 const ImportantDates2027 = () => {
   const dates = [["Submission of extended abstracts/full papers starts", "20 October 2026"], ["Last date to submit extended abstracts", "31 December 2026"], ["Notification of acceptance of extended abstracts/full papers", "5 January 2027"], ["Last date to submit full papers", "15 January 2027"], ["Last date for registration", "5 February 2027"], ["Pre-conference research forum", "11 February 2027"], ["International conference", "11-12 February 2027"]];
-  return <div className="space-y-4"><h3 className="font-bold text-mainBlue text-2xl">Important Dates</h3><Table className="border border-gray-300 bg-purple-50"><TableHeader><TableRow><TableHead>Milestone</TableHead><TableHead>Date</TableHead></TableRow></TableHeader><TableBody>{dates.map(([event, date]) => <TableRow key={event}><TableCell>{event}</TableCell><TableCell>{date}</TableCell></TableRow>)}</TableBody></Table></div>;
+  return <div className="space-y-4"><h3 className="font-bold text-brandPurple text-2xl">Important Dates</h3><Table className="border border-gray-300 bg-purple-50"><TableHeader><TableRow><TableHead>Milestone</TableHead><TableHead>Date</TableHead></TableRow></TableHeader><TableBody>{dates.map(([event, date]) => <TableRow key={event}><TableCell>{event}</TableCell><TableCell>{date}</TableCell></TableRow>)}</TableBody></Table></div>;
 };
 
 const RegistrationFees2027 = () => {
   const fees = [["Corporate Delegates", "INR 2,800", "INR 3,000"], ["Academicians", "INR 1,800", "INR 2,000"], ["Students / Research Scholars", "INR 800", "INR 1,000"], ["Foreign Participants", "USD 40", "USD 50"]];
-  return <div className="space-y-4"><h3 className="font-bold text-mainBlue text-2xl">Registration Fees</h3><Table className="border border-gray-300 bg-purple-50"><TableHeader><TableRow><TableHead>Category</TableHead><TableHead>Early-bird fee</TableHead><TableHead>Registration fee</TableHead></TableRow></TableHeader><TableBody>{fees.map(([category, early, standard]) => <TableRow key={category}><TableCell>{category}</TableCell><TableCell>{early}</TableCell><TableCell>{standard}</TableCell></TableRow>)}</TableBody></Table></div>;
+  return <div className="space-y-4"><h3 className="font-bold text-brandPurple text-2xl">Registration Fees</h3><Table className="border border-gray-300 bg-purple-50"><TableHeader><TableRow><TableHead>Category</TableHead><TableHead>Early-bird fee</TableHead><TableHead>Registration fee</TableHead></TableRow></TableHeader><TableBody>{fees.map(([category, early, standard]) => <TableRow key={category}><TableCell>{category}</TableCell><TableCell>{early}</TableCell><TableCell>{standard}</TableCell></TableRow>)}</TableBody></Table></div>;
 };
 
 const PublishingOpportunities2027 = () => (
   <div className="space-y-4 text-gray-700">
-    <h3 className="font-bold text-mainBlue text-2xl">Publication Opportunities</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Publication Opportunities</h3>
     <p>Selected high-quality papers may be considered for publication in reputed Scopus- and ABDC-indexed journals, subject to peer review, editorial evaluation, journal scope, and each journal's publication policies.</p>
     <p>Possible publication pathway:</p>
     <ol className="grid list-decimal gap-2 pl-6 sm:grid-cols-2"><li>Research submission</li><li>Peer review</li><li>Conference presentation</li><li>Paper development and revision</li><li>Journal consideration or submission</li></ol>
@@ -474,12 +474,12 @@ const PublishingOpportunities2027 = () => (
 
 const SubmissionGuidelines2027 = () => {
   const rules = ["The conference accepts extended abstracts and full papers.", "Extended abstracts must be 700-1,000 words, including references.", "Full papers must not exceed 6,000 words, including references.", "Both submissions must include a 100-200 word abstract and 4-5 keywords.", "The full paper must include a title page with the paper title, author names, affiliations, and corresponding author's email address.", "Use double spacing, one-inch margins, Times New Roman 12-point font, and consecutive page numbers.", "Submit the paper as a Word document (.docx or .doc) or PDF (.pdf). Name the file using the submission ID.", "Use APA (American Psychological Association) 7th edition referencing style.", "Submissions must be in English. Submissions that do not follow the guidelines will not be considered."];
-  return <div className="space-y-4"><h3 className="font-bold text-mainBlue text-2xl">Guidelines for Authors</h3><ul className="list-disc space-y-2 pl-6 text-gray-700">{rules.map((rule) => <li key={rule}>{rule}</li>)}</ul><p className="text-gray-700">For enquiries, email <a className="font-semibold text-red-600" href="mailto:icbmt2027@ssim.ac.in">icbmt2027@ssim.ac.in</a>.</p></div>;
+  return <div className="space-y-4"><h3 className="font-bold text-brandPurple text-2xl">Guidelines for Authors</h3><ul className="list-disc space-y-2 pl-6 text-gray-700">{rules.map((rule) => <li key={rule}>{rule}</li>)}</ul><p className="text-gray-700">For enquiries, email <a className="font-semibold text-red-600" href="mailto:icbmt2027@ssim.ac.in">icbmt2027@ssim.ac.in</a>.</p></div>;
 };
 
 const OnlineRegistration2027 = () => (
   <div className="space-y-5">
-    <h3 className="font-bold text-mainBlue text-2xl">Register for the Conference</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Register for the Conference</h3>
     <div className="grid items-center gap-6 md:grid-cols-[minmax(0,1fr)_280px]">
       <div className="space-y-4">
         <p className="text-gray-700">Register for the international conference on 11-12 February 2027. The registration deadline is 5 February 2027.</p>
@@ -510,7 +510,7 @@ const Conferences = () => {
       <div id="conference-navigation" className="min-h-screen scroll-mt-6 bg-gradient-to-b from-gray-50 to-white py-10 sm:py-16">
         {/* Main Content */}
         <div className="container max-w-7xl mx-auto px-4 py-8 sm:pb-0">
-          <h2 className="mb-8 font-playfair text-3xl font-bold text-mainBlue sm:text-4xl">
+          <h2 className="mb-8 font-playfair text-3xl font-bold text-brandPurple sm:text-4xl">
             Conference information
           </h2>
           <div className="lg:grid lg:grid-cols-[350px_1fr] gap-8">
@@ -577,7 +577,7 @@ const Conferences = () => {
                           ?.icon,
                         { className: "w-8 h-8 text-red-600" }
                       )}
-                    <h2 className="text-3xl text-mainBlue font-bold">
+                    <h2 className="text-3xl text-brandPurple font-bold">
                       {
                         navigationSections.find((s) => s.id === activeSection)
                           ?.label
@@ -620,7 +620,7 @@ const Conferences = () => {
         <div className="container mx-auto max-w-7xl px-4 py-8">
           <div className="mb-6 flex items-center gap-3">
             <ArrowRight className="h-7 w-7 text-red-600" aria-hidden="true" />
-            <h2 className="font-playfair text-3xl font-bold text-mainBlue sm:text-4xl">SAMAROH-2027</h2>
+            <h2 className="font-playfair text-3xl font-bold text-brandPurple sm:text-4xl">SAMAROH-2027</h2>
           </div>
           <Card className="border">
             <CardContent className="p-6">

@@ -1261,7 +1261,7 @@ export default function LifeAtSsim() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-12">
           <WordPullUp
             words="Explore Life at SSIM"
-            className="text-4xl md:text-5xl text-left sm:text-center font-bold tracking-tight text-mainBlue mt-8 mb-4 md:mb-6"
+            className="text-4xl md:text-5xl text-left sm:text-center font-bold tracking-tight text-brandPurple mt-8 mb-4 md:mb-6"
           />
           <p className="text-base text-center max-w-4xl mx-auto text-gray-600">
             Siva Sivani strongly believes in motivating the students to become leaders by giving them ample
@@ -1292,7 +1292,7 @@ export default function LifeAtSsim() {
                   "min-h-11 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-[#4239c4] focus:ring-offset-2",
                   isActive
                     ? "bg-brandPurple text-white shadow-md"
-                    : "bg-white text-slate-600 hover:bg-[#ecebff] hover:text-[#4239c4]"
+                    : "bg-white text-slate-600 hover:bg-[#ecebff] hover:text-brandPurple"
                 )}
               >
                 {tab.label}
@@ -1372,13 +1372,13 @@ export default function LifeAtSsim() {
                       
                       {/* Card Content - Title and View More */}
                       <div className="flex flex-col flex-grow px-2">
-                        <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-[#4239c4] transition-colors leading-[1.4]">
+                        <h3 className="text-[19px] md:text-[21px] font-medium text-[#2d2b52] group-hover:text-brandPurple transition-colors leading-[1.4]">
                           {category.heading}
                         </h3>
                         
                         <Button 
                           variant="ghost" 
-                          className="w-fit p-0 h-auto text-gray-400 hover:text-[#4239c4] hover:bg-transparent font-medium group/btn flex items-center mt-3 text-sm transition-colors"
+                          className="w-fit p-0 h-auto text-gray-400 hover:text-brandPurple hover:bg-transparent font-medium group/btn flex items-center mt-3 text-sm transition-colors"
                         >
                           View More 
                           <ChevronRight className="w-4 h-4 ml-1 transition-transform group-hover/btn:translate-x-1" />

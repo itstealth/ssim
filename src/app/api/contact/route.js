@@ -52,7 +52,7 @@ export async function POST(request) {
     const emailContent = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f9f9f9;">
         <div style="background-color: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-          <h2 style="color: #2563eb; margin-bottom: 20px; border-bottom: 2px solid #e5e7eb; padding-bottom: 10px;">
+          <h2 style="color: #400F60; margin-bottom: 20px; border-bottom: 2px solid #e5e7eb; padding-bottom: 10px;">
             New Contact Form Submission - SSIM Website
           </h2>
           
@@ -66,13 +66,13 @@ export async function POST(request) {
               <tr>
                 <td style="padding: 8px 0; font-weight: bold; color: #374151;">Email:</td>
                 <td style="padding: 8px 0; color: #6b7280;">
-                  <a href="mailto:${email}" style="color: #2563eb; text-decoration: none;">${email}</a>
+                  <a href="mailto:${email}" style="color: #400F60; text-decoration: none;">${email}</a>
                 </td>
               </tr>
               <tr>
                 <td style="padding: 8px 0; font-weight: bold; color: #374151;">Phone:</td>
                 <td style="padding: 8px 0; color: #6b7280;">
-                  <a href="tel:${phone}" style="color: #2563eb; text-decoration: none;">${phone}</a>
+                  <a href="tel:${phone}" style="color: #400F60; text-decoration: none;">${phone}</a>
                 </td>
               </tr>
               <tr>
@@ -84,7 +84,7 @@ export async function POST(request) {
           
           <div style="margin-bottom: 20px;">
             <h3 style="color: #374151; margin-bottom: 15px;">Message</h3>
-            <div style="background-color: #f3f4f6; padding: 15px; border-radius: 5px; border-left: 4px solid #2563eb;">
+            <div style="background-color: #f3f4f6; padding: 15px; border-radius: 5px; border-left: 4px solid #400F60;">
               <p style="margin: 0; line-height: 1.6; color: #374151; white-space: pre-wrap;">${message}</p>
             </div>
           </div>

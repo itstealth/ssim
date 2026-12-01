@@ -61,7 +61,7 @@ const faqs = [
               key={stat.label}
               className="rounded-xl bg-gradient-to-br from-purple-50 to-purple-50 border border-purple-100 p-3 text-center"
             >
-              <p className="text-[18px] font-bold text-[#1B50EC] leading-tight">
+              <p className="text-[18px] font-bold text-brandPurple leading-tight">
                 {stat.value}
               </p>
               <p className="text-[11px] text-slate-500 mt-1">{stat.label}</p>

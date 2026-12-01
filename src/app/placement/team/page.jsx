@@ -69,7 +69,7 @@ export default function PlacementTeams() {
               </div>
             </div>
             <div className="col-span-2 md:col-span-1 mt-12 md:mt-0 lg:mr-12">
-              <h1 className="text-3xl font-bold leading-tight md:text-4xl text-mainBlue mb-12">
+              <h1 className="text-3xl font-bold leading-tight md:text-4xl text-brandPurple mb-12">
                 We focus on engaging industry to provide illuminating learning
                 experiences and fulfilling career opportunities for our
                 graduates.

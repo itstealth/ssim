@@ -290,7 +290,7 @@ const Overview = () => (
       domains of management.
     </p>
 
-    <h3 className="font-bold text-mainBlue text-2xl">Program Objectives</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Program Objectives</h3>
     <p className="text-gray-700 text-lg">
       The program aims to fulfill the following objectives:
     </p>
@@ -309,7 +309,7 @@ const Overview = () => (
         To promote research that leads to effective decisions by the corporate world
       </li>
     </ul>
-    <h3 className="font-bold text-mainBlue text-2xl">Program Duration</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Program Duration</h3>
     <p className="text-gray-700 text-lg">
       The EFPM at SSIM is three years' duration. Students are required to ensure
       that they complete all requirements of the program within the stipulated
@@ -320,7 +320,7 @@ const Overview = () => (
       the maximum period allowed for the submission of the Thesis is five years
       from the date of admission to the Program.
     </p>
-    <h3 className="font-bold text-mainBlue text-2xl">Other Requirements</h3>
+    <h3 className="font-bold text-brandPurple text-2xl">Other Requirements</h3>
     <p className="text-gray-700 text-lg mb-6">
       For the award of <strong>Executive Fellow Program in Management (EFPM)</strong>, the
       candidate needs to fulfil specific requirements as specified by the
@@ -355,7 +355,7 @@ const Overview = () => (
         >
           <div className="absolute inset-0 bg-gradient-to-b from-primary/10 to-primary/5 rounded-lg -z-10 opacity-0 group-hover:opacity-100 transition-opacity" />
           <div className="p-6 rounded-lg hover:scale-105 transition-all duration-300 border space-y-4 h-full">
-            <item.icon className="w-8 h-8 text-mainBlue" />
+            <item.icon className="w-8 h-8 text-brandPurple" />
             <h3 className="font-semibold text-red-600 text-xl">{item.title}</h3>
             <p className="text-gray-700">{item.description}</p>
           </div>
@@ -384,7 +384,7 @@ const Process = () => (
           {item.step}
         </div>
         <div className="space-y-2">
-          <h3 className="text-2xl font-semibold text-mainBlue">{item.title}</h3>
+          <h3 className="text-2xl font-semibold text-brandPurple">{item.title}</h3>
           {/* <p className="text-xl font-semibold text-gray-700">
             {item.description}
           </p> */}
@@ -408,7 +408,7 @@ const Fees = () => (
   <div className="space-y-8">
     <Card className="border-none shadow-none">
       <CardHeader>
-        <CardTitle className="text-3xl text-[#002f87]">Fee Structure</CardTitle>
+        <CardTitle className="text-3xl text-brandPurple">Fee Structure</CardTitle>
         <CardDescription className="text-lg text-red-600 font-semibold">
           Total Program Fee: ₹4,50,000 (INR Four Lakh Fifty Thousand Only)
         </CardDescription>
@@ -416,7 +416,7 @@ const Fees = () => (
       <CardContent className="space-y-6">
         {/* Regular Fee Structure */}
         <div>
-          <h3 className="text-xl font-semibold mb-4 text-[#002f87]">
+          <h3 className="text-xl font-semibold mb-4 text-brandPurple">
             Regular Fee Structure
           </h3>
           <div className="rounded-lg overflow-hidden border">
@@ -461,7 +461,7 @@ const Fees = () => (
 
         {/* Stipend Structure */}
         <div>
-          <h3 className="text-xl font-semibold mb-4 text-[#002f87]">
+          <h3 className="text-xl font-semibold mb-4 text-brandPurple">
             Financial Support (Full-time Research Scholars)
           </h3>
           <div className="rounded-lg overflow-hidden border">
@@ -506,7 +506,7 @@ const Fees = () => (
 
         {/* Important Notes */}
         <div className="bg-brandPurple/5 p-4 rounded-lg space-y-2">
-          <h4 className="font-semibold text-[#002f87] text-lg">
+          <h4 className="font-semibold text-brandPurple text-lg">
             Important Notes:
           </h4>
           <ul className="list-disc list-inside space-y-1 text-lg text-black">
@@ -540,7 +540,7 @@ const Fees = () => (
 // const Dates = () => (
 //   <Card className="border-none shadow-none">
 //     <CardHeader>
-//       <CardTitle className="text-3xl text-mainBlue">Important Dates</CardTitle>
+//       <CardTitle className="text-3xl text-brandPurple">Important Dates</CardTitle>
 //       <CardDescription className="text-lg text-red-600">
 //         Mark these key dates in your calendar
 //       </CardDescription>
@@ -558,7 +558,7 @@ const Fees = () => (
 //             <time className="text-sm text-red-600 font-semibold">
 //               {item.date}
 //             </time>
-//             <h3 className="text-lg font-semibold text-mainBlue mt-2">
+//             <h3 className="text-lg font-semibold text-brandPurple mt-2">
 //               {item.event}
 //             </h3>
 //             <p className="text-gray-700 text-lg mt-1">{item.description}</p>
@@ -744,7 +744,7 @@ export default function EFPM() {
                           ?.icon,
                         { className: "w-8 h-8 text-red-600" }
                       )}
-                    <h2 className="text-3xl text-mainBlue font-bold">
+                    <h2 className="text-3xl text-brandPurple font-bold">
                       {
                         navigationSections.find((s) => s.id === activeSection)
                           ?.label

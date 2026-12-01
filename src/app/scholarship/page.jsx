@@ -163,9 +163,9 @@ export default function Scholarships() {
                   <Table>
                     <TableHeader>
                       <TableRow className="bg-purple-100">
-                        <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">Term Rank</TableHead>
-                        <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">Eligible Terms</TableHead>
-                        <TableHead className="bg-purple-100 text-[#002f87] font-semibold text-lg">Award per Term</TableHead>
+                        <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">Term Rank</TableHead>
+                        <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">Eligible Terms</TableHead>
+                        <TableHead className="bg-purple-100 text-brandPurple font-semibold text-lg">Award per Term</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
@@ -215,7 +215,7 @@ export default function Scholarships() {
           >
             <Card className="border-none shadow-lg">
               <CardHeader>
-                <CardTitle className="text-2xl text-[#002f87] font-bold">
+                <CardTitle className="text-2xl text-brandPurple font-bold">
                   General Conditions for Availing Scholarships
                 </CardTitle>
               </CardHeader>

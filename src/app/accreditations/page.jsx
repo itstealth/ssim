@@ -48,7 +48,7 @@ const ServiceCard = ({ title, description, features, image }) => {
                 </DialogTrigger>
                 <DialogContent className="max-w-2xl">
                   <DialogHeader>
-                    <DialogTitle className="text-mainBlue">{title}</DialogTitle>
+                    <DialogTitle className="text-brandPurple">{title}</DialogTitle>
                   </DialogHeader>
                   <div className="mt-4">
                     <p className="text-slate-700 text-base leading-relaxed">
