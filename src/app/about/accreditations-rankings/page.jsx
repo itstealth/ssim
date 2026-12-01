@@ -93,13 +93,13 @@ export default function AccreditationsRankings() {
             <TabsList className="grid w-full grid-cols-2 text-navy bg-gradient-to-r from-purple-200 via-purple-50 to-purple-200">
               <TabsTrigger
                 value="accreditations"
-                className="data-[state=active]:bg-mainBlue data-[state=active]:text-white"
+                className="data-[state=active]:bg-brandPurple data-[state=active]:text-white"
               >
                 Accreditations
               </TabsTrigger>
               <TabsTrigger
                 value="rankings"
-                className="data-[state=active]:bg-mainBlue data-[state=active]:text-white"
+                className="data-[state=active]:bg-brandPurple data-[state=active]:text-white"
               >
                 Rankings
               </TabsTrigger>
@@ -120,7 +120,7 @@ export default function AccreditationsRankings() {
 const RankingCard = ({ title, description, rankings }) => {
   return (
     <Card className="w-full py-0 gap-0 max-w-full overflow-hidden border-none bg-card text-card-foreground shadow-lg transition-all duration-300 hover:shadow-xl">
-      <CardHeader className="bg-mainBlue text-white py-4">
+      <CardHeader className="bg-brandPurple text-white py-4">
         <div className="flex items-center gap-2">
           <Trophy className="h-5 min-w-5 text-white mr-2" />
           <CardTitle className="text-xl font-bold tracking-tight">

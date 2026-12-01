@@ -66,7 +66,7 @@ export default function WhySSIM() {
           >
             {reasons.map((r) => (
               <div key={r.title} className={`why-card rounded-[18px] p-[22px_20px] border border-slate-200/80 shrink-0 snap-center w-[80vw] sm:w-auto bg-white shadow-[0_12px_28px_rgba(16,34,105,0.05)] ${secondHomeTheme.surfaceLift}`}>
-                <div className="w-[46px] h-[46px] bg-gradient-to-br from-purple-700 to-[#1B50EC] rounded-xl grid place-items-center text-[22px] mb-3 shadow-[0_10px_24px_rgba(107,33,168,0.18)]">{r.icon}</div>
+                <div className="w-[46px] h-[46px] bg-gradient-to-br from-purple-700 to-brandPurple rounded-xl grid place-items-center text-[22px] mb-3 shadow-[0_10px_24px_rgba(107,33,168,0.18)]">{r.icon}</div>
                 <h3 className="text-[14px] font-bold text-slate-900 mb-[6px]">{r.title}</h3>
                 <p className="text-[13px] text-slate-600 leading-[1.65]">{r.desc}</p>
               </div>

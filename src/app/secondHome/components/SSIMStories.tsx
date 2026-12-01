@@ -92,7 +92,7 @@ export default function SSIMStories() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/50 to-transparent" />
             <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-16 h-16 bg-gradient-to-br from-purple-700 to-[#1B50EC] rounded-full flex items-center justify-center hover:opacity-95 transition-colors shadow-[0_12px_28px_rgba(107,33,168,0.22)]">
+            <div className="w-16 h-16 bg-gradient-to-br from-purple-700 to-brandPurple rounded-full flex items-center justify-center hover:opacity-95 transition-colors shadow-[0_12px_28px_rgba(107,33,168,0.22)]">
               <div className="w-0 h-0 border-t-[12px] border-t-transparent border-l-[20px] border-l-white border-b-[12px] border-b-transparent ml-1" />
             </div>
           </div>

@@ -42,7 +42,7 @@ const ServiceCard = ({ title, description, features, image }) => {
             <div className="md:hidden">
               <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
                 <DialogTrigger asChild>
-                  <Button className="text-white hover:text-white/80 bg-mainBlue h-auto">
+                  <Button className="text-white hover:text-white/80 bg-brandPurple h-auto">
                     Read More <ArrowRight className="ml-1 h-4 w-4" />
                   </Button>
                 </DialogTrigger>

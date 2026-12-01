@@ -154,7 +154,7 @@ export default function BlogDetail({ initialPost }) {
           {(thead || headerRows.length > 0) && (
             <TableHeader
               className="blog-table-header"
-              style={{ backgroundColor: "#002F87", background: "#002F87" }}
+              style={{ backgroundColor: "#400F60", background: "#400F60" }}
             >
               {thead
                 ? Array.from(thead.querySelectorAll("tr")).map(
@@ -163,8 +163,8 @@ export default function BlogDetail({ initialPost }) {
                         key={rowIndex}
                         className="blog-table-header-row"
                         style={{
-                          backgroundColor: "#002F87",
-                          background: "#002F87",
+                          backgroundColor: "#400F60",
+                          background: "#400F60",
                         }}
                       >
                         {Array.from(tr.querySelectorAll("th, td")).map(
@@ -173,8 +173,8 @@ export default function BlogDetail({ initialPost }) {
                               key={cellIndex}
                               className="px-6 py-4 text-left font-bold text-white border-b-2 border-slate-300 whitespace-nowrap blog-table-header-cell"
                               style={{
-                                backgroundColor: "#002F87",
-                                background: "#002F87",
+                                backgroundColor: "#400F60",
+                                background: "#400F60",
                                 color: "#ffffff",
                               }}
                               dangerouslySetInnerHTML={{
@@ -191,8 +191,8 @@ export default function BlogDetail({ initialPost }) {
                       key={rowIndex}
                       className="blog-table-header-row"
                       style={{
-                        backgroundColor: "#002F87",
-                        background: "#002F87",
+                        backgroundColor: "#400F60",
+                        background: "#400F60",
                       }}
                     >
                       {Array.from(tr.querySelectorAll("th, td")).map(
@@ -201,8 +201,8 @@ export default function BlogDetail({ initialPost }) {
                             key={cellIndex}
                             className="px-6 py-4 text-left font-bold text-white border-b-2 border-slate-300 whitespace-nowrap blog-table-header-cell"
                             style={{
-                              backgroundColor: "#002F87",
-                              background: "#002F87",
+                              backgroundColor: "#400F60",
+                              background: "#400F60",
                               color: "#ffffff",
                             }}
                             dangerouslySetInnerHTML={{ __html: cell.innerHTML }}
@@ -234,7 +234,7 @@ export default function BlogDetail({ initialPost }) {
                                 key={cellIndex}
                                 className={`px-6 py-4 text-slate-700 whitespace-nowrap ${
                                   isHeader
-                                    ? "font-bold text-white bg-mainBlue"
+                                    ? "font-bold text-white bg-brandPurple"
                                     : ""
                                 }`}
                                 dangerouslySetInnerHTML={{
@@ -263,7 +263,7 @@ export default function BlogDetail({ initialPost }) {
                               key={cellIndex}
                               className={`px-6 py-4 text-slate-700 whitespace-nowrap ${
                                 isHeader
-                                  ? "font-bold text-white bg-mainBlue"
+                                  ? "font-bold text-white bg-brandPurple"
                                   : ""
                               }`}
                               dangerouslySetInnerHTML={{

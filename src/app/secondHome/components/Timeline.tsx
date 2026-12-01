@@ -83,7 +83,7 @@ function EraCard({ era, index, above }: { era: (typeof eras)[0]; index: number; 
               transition={{ delay: index * 0.1 + 0.2 + j * 0.07 }}
               className="flex items-start gap-1.5 text-[10.5px] text-slate-600 leading-[1.45]"
             >
-              <span className="mt-[4px] w-[3px] h-[3px] rounded-full bg-[#1B50EC] shrink-0" />
+              <span className="mt-[4px] w-[3px] h-[3px] rounded-full bg-brandPurple shrink-0" />
               {e}
             </motion.li>
           ))}
@@ -111,7 +111,7 @@ function EraCard({ era, index, above }: { era: (typeof eras)[0]; index: number; 
           animate={{ scale: [1, 2.4, 1], opacity: [0.4, 0, 0.4] }}
           transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut", delay: index * 0.4 }}
         />
-        <div className="w-4 h-4 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] border-[3px] border-white shadow-[0_0_12px_3px_rgba(107,33,168,0.18)]" />
+        <div className="w-4 h-4 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple border-[3px] border-white shadow-[0_0_12px_3px_rgba(107,33,168,0.18)]" />
       </motion.div>
     </motion.div>
   );
@@ -128,7 +128,7 @@ export default function Timeline() {
       {/* Glow blobs */}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute top-10 left-1/4 w-[500px] h-[300px] rounded-full opacity-[0.05] blur-[90px] bg-purple-400" />
-        <div className="absolute bottom-10 right-1/4 w-[400px] h-[300px] rounded-full opacity-[0.05] blur-[90px] bg-[#1B50EC]" />
+        <div className="absolute bottom-10 right-1/4 w-[400px] h-[300px] rounded-full opacity-[0.05] blur-[90px] bg-brandPurple" />
       </div>
 
       {/* Header */}
@@ -218,7 +218,7 @@ export default function Timeline() {
             <div key={i} className="flex flex-col gap-2 w-[180px] shrink-0">
               {/* Dot + line */}
               <div className="flex items-center gap-2">
-                <div className="w-3 h-3 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] shadow-[0_0_8px_2px_rgba(107,33,168,0.2)] shrink-0" />
+                <div className="w-3 h-3 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple shadow-[0_0_8px_2px_rgba(107,33,168,0.2)] shrink-0" />
                 <div className="h-[1px] flex-1 bg-slate-200" />
               </div>
               {/* Card */}
@@ -234,7 +234,7 @@ export default function Timeline() {
                 <ul className="space-y-1">
                   {era.events.map((e, j) => (
                     <li key={j} className="flex items-start gap-1 text-[11px] text-slate-600 leading-[1.4]">
-                      <span className="mt-[4px] w-[3px] h-[3px] rounded-full bg-[#1B50EC] shrink-0" />
+                      <span className="mt-[4px] w-[3px] h-[3px] rounded-full bg-brandPurple shrink-0" />
                       {e}
                     </li>
                   ))}

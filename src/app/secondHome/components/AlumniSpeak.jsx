@@ -123,7 +123,7 @@ export default function AlumniSpeak() {
                     />
                     {isActive && (
                       <span className="absolute inset-0 flex items-center justify-center">
-                        <span className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-purple-700 to-[#1B50EC] rounded-full flex items-center justify-center shadow-[0_12px_28px_rgba(107,33,168,0.35)] transition-transform duration-300 group-hover:scale-110">
+                        <span className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-purple-700 to-brandPurple rounded-full flex items-center justify-center shadow-[0_12px_28px_rgba(107,33,168,0.35)] transition-transform duration-300 group-hover:scale-110">
                           <span className="w-0 h-0 border-t-[14px] border-t-transparent border-l-[22px] border-l-white border-b-[14px] border-b-transparent ml-1" />
                         </span>
                       </span>
@@ -139,7 +139,7 @@ export default function AlumniSpeak() {
           type="button"
           onClick={scrollPrev}
           aria-label="Previous testimonial"
-          className="absolute left-[4%] sm:left-[8%] lg:left-[16%] top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] text-white flex items-center justify-center shadow-[0_10px_24px_rgba(16,34,105,0.3)] hover:scale-105 transition-transform"
+          className="absolute left-[4%] sm:left-[8%] lg:left-[16%] top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple text-white flex items-center justify-center shadow-[0_10px_24px_rgba(16,34,105,0.3)] hover:scale-105 transition-transform"
         >
           <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>
@@ -147,7 +147,7 @@ export default function AlumniSpeak() {
           type="button"
           onClick={scrollNext}
           aria-label="Next testimonial"
-          className="absolute right-[4%] sm:right-[8%] lg:right-[16%] top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] text-white flex items-center justify-center shadow-[0_10px_24px_rgba(16,34,105,0.3)] hover:scale-105 transition-transform"
+          className="absolute right-[4%] sm:right-[8%] lg:right-[16%] top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple text-white flex items-center justify-center shadow-[0_10px_24px_rgba(16,34,105,0.3)] hover:scale-105 transition-transform"
         >
           <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
         </button>

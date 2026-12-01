@@ -138,7 +138,7 @@ const NavContent = ({ activeSection, setActiveSection, sections }) => (
           className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-left transition-colors
             ${
               activeSection === section.id
-                ? "bg-mainBlue text-white"
+                ? "bg-brandPurple text-white"
                 : "hover:bg-muted text-red-600"
             }`}
         >
@@ -484,7 +484,7 @@ const OnlineRegistration2027 = () => (
       <div className="space-y-4">
         <p className="text-gray-700">Register for the international conference on 11-12 February 2027. The registration deadline is 5 February 2027.</p>
         <a href={registrationUrl} target="_blank" rel="noopener noreferrer">
-          <Button className="bg-mainBlue text-white hover:bg-mainBlue/90">Open Registration Form <ArrowRight className="ml-2 h-4 w-4" /></Button>
+          <Button className="bg-brandPurple text-white hover:bg-brandPurple/90">Open Registration Form <ArrowRight className="ml-2 h-4 w-4" /></Button>
         </a>
         <p className="text-gray-700">Conference email: <a className="font-semibold text-red-600" href="mailto:icbmt2027@ssim.ac.in">icbmt2027@ssim.ac.in</a></p>
         <p className="text-gray-700">Conference website: <a className="font-semibold text-red-600" href="https://ssim.ac.in">ssim.ac.in</a></p>

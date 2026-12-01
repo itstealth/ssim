@@ -171,10 +171,10 @@ function BlogContent({ initialPosts }) {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl sm:text-5xl font-bold mb-4 pb-2 bg-clip-text text-transparent bg-mainBlue inline-block">
+            <h2 className="text-3xl sm:text-5xl font-bold mb-4 pb-2 bg-clip-text text-transparent bg-brandPurple inline-block">
               {filterCategory ? `Category: ${filterCategory}` : filterTag ? `Tag: ${filterTag}` : 'Our recent blogs'}
             </h2>
-            <div className="w-20 h-1 bg-mainBlue mx-auto mb-6"></div>
+            <div className="w-20 h-1 bg-brandPurple mx-auto mb-6"></div>
             <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
               {filterCategory || filterTag ? `Showing all articles related to ${filterCategory || filterTag}` : 'Discover insights and knowledge from our expert contributors on topics that matter to you.'}
             </p>
@@ -299,8 +299,8 @@ function BlogContent({ initialPosts }) {
                             variant={currentPage === page ? "default" : "outline"}
                             className={`h-8 w-8 sm:h-10 sm:w-10 ${
                               currentPage === page
-                                ? "bg-mainBlue text-white"
-                                : "hover:bg-mainBlue/80"
+                                ? "bg-brandPurple text-white"
+                                : "hover:bg-brandPurple/80"
                             }`}
                           >
                             {page}

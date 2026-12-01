@@ -49,7 +49,7 @@ export default function Placements() {
                 key={c.title}
                 className={`bg-white rounded-[18px] px-6 py-5 border border-slate-200/80 flex items-center gap-[18px] transition-all duration-300 hover:border-purple-700/20 hover:shadow-[0_16px_40px_rgba(16,34,105,0.08)] hover:translate-x-1 ${secondHomeTheme.surfaceLift}`}
               >
-                <div className="w-[52px] h-[52px] rounded-xl bg-gradient-to-br from-purple-700/15 to-[#1B50EC]/15 grid place-items-center text-2xl flex-shrink-0">
+                <div className="w-[52px] h-[52px] rounded-xl bg-gradient-to-br from-purple-700/15 to-brandPurple/15 grid place-items-center text-2xl flex-shrink-0">
                   {c.icon}
                 </div>
                 <div>

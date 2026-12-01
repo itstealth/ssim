@@ -17,7 +17,7 @@ export default function CTASection() {
             href="https://apply.ssim.ac.in"
             target="_blank"
             rel="noreferrer"
-            className="bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] text-white px-9 py-[14px] rounded-[12px] font-extrabold text-[15px] no-underline transition-all hover:-translate-y-[2px] shadow-[0_10px_28px_rgba(16,34,105,0.16)] hover:shadow-[0_14px_34px_rgba(16,34,105,0.22)]"
+            className="bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple text-white px-9 py-[14px] rounded-[12px] font-extrabold text-[15px] no-underline transition-all hover:-translate-y-[2px] shadow-[0_10px_28px_rgba(16,34,105,0.16)] hover:shadow-[0_14px_34px_rgba(16,34,105,0.22)]"
           >
             Apply Now — 2027 Batch
           </a>

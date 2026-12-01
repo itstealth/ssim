@@ -332,14 +332,14 @@ const AlumniSection = () => {
             <Button
               size="icon"
               onClick={handlePrevious}
-              className="rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] text-white"
+              className="rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple text-white"
             >
               <ArrowLeft className="h-6 w-6" />
             </Button>
             <Button
               size="icon"
               onClick={handleNext}
-              className="rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] text-white"
+              className="rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple text-white"
             >
               <ArrowRight className="h-6 w-6" />
             </Button>
@@ -358,10 +358,10 @@ const AlumniSection = () => {
               className="group gap-0 text-white px-0 py-0 h-0 rounded-none"
               size="lg"
             >
-              <div className="bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] h-11 flex items-center pl-8 pr-4">
+              <div className="bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple h-11 flex items-center pl-8 pr-4">
                 View All Alumni
               </div>
-              <div className="bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] h-11 flex items-center px-4">
+              <div className="bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple h-11 flex items-center px-4">
                 <ArrowRight className="w-4 bg-transparent h-4 transition-transform group-hover:translate-x-1" />
               </div>
             </Button>
@@ -385,8 +385,8 @@ const AlumniSection = () => {
           <div className="bg-red-600 h-11 flex items-center pl-8 pr-4 hover:bg-red-700">
             View All Alumni
           </div>
-          <div className="bg-mainBlue h-11 flex items-center px-4">
-            <ArrowRight className="w-4 bg-mainBlue h-4 transition-transform group-hover:translate-x-1" />
+          <div className="bg-brandPurple h-11 flex items-center px-4">
+            <ArrowRight className="w-4 bg-brandPurple h-4 transition-transform group-hover:translate-x-1" />
           </div>
         </Button>
       </Link>

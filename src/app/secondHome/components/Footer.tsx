@@ -280,7 +280,7 @@ export default function Footer() {
                           className={`gap-2 rounded-full hover:opacity-90 transition-colors shadow-[0_10px_24px_rgba(16,34,105,0.08)] ${
                             isPurpleHome
                             ? "bg-white/10 text-white border border-white/15"
-                            : "bg-gradient-to-r from-purple-700 to-[#1B50EC] text-white"
+                            : "bg-gradient-to-r from-purple-700 to-brandPurple text-white"
                           }`}
                         >
                           <Phone className="h-4 w-4" />

@@ -209,7 +209,7 @@ export default function FeedbackForm() {
       <section className="py-16 px-5 sm:px-0 sm:py-20">
         <Card className="w-full max-w-2xl mx-auto shadow-lg border-t-4 border-t-mainBlue">
           <CardHeader className="text-center space-y-2 pb-6">
-            <CardTitle className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-mainBlue bg-clip-text text-transparent">
+            <CardTitle className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-brandPurple bg-clip-text text-transparent">
               Fill the form and share your thoughts...
             </CardTitle>
             <p className="text-muted-foreground text-sm">
@@ -423,7 +423,7 @@ export default function FeedbackForm() {
               <div className="pt-2">
                 <Button
                   type="submit"
-                  className="w-full sm:w-auto min-w-[120px] bg-mainBlue text-white hover:bg-mainBlue/80 transition-all duration-300 flex items-center gap-2"
+                  className="w-full sm:w-auto min-w-[120px] bg-brandPurple text-white hover:bg-brandPurple/80 transition-all duration-300 flex items-center gap-2"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (

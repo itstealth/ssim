@@ -98,7 +98,7 @@ const AdmissionProgramTabs = () => {
                   <TabsTrigger
                     key={program.id}
                     value={program.id}
-                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-mainBlue data-[state=active]:text-primary-foreground transition-all duration-200"
+                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-brandPurple data-[state=active]:text-primary-foreground transition-all duration-200"
                   >
                     {program.name}
                   </TabsTrigger>
@@ -122,7 +122,7 @@ const AdmissionProgramTabs = () => {
                   <TabsTrigger
                     key={program.id}
                     value={program.id}
-                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-mainBlue data-[state=active]:text-primary-foreground transition-all duration-200"
+                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-brandPurple data-[state=active]:text-primary-foreground transition-all duration-200"
                   >
                     {program.name}
                   </TabsTrigger>

@@ -206,7 +206,7 @@ export default function Footer() {
                 24/7 Women Helpline Number
               </p>
               <a href="tel:+919133305062">
-                <Button className="gap-2 bg-mainBlue text-white rounded-full hover:bg-mainBlue/80 hover:text-primary-foreground transition-colors">
+                <Button className="gap-2 bg-brandPurple text-white rounded-full hover:bg-brandPurple/80 hover:text-primary-foreground transition-colors">
                   <Phone className="h-4 w-4" />
                   91333 05062
                 </Button>
@@ -268,7 +268,7 @@ export default function Footer() {
                   className="flex-1 border-purple-200 focus:border-mainBlue focus:ring-mainBlue"
                   required
                 />
-                <Button type="submit" className="bg-mainBlue hover:bg-mainBlue/90 text-white font-medium">
+                <Button type="submit" className="bg-brandPurple hover:bg-brandPurple/90 text-white font-medium">
                   Subscribe
                 </Button>
               </form>

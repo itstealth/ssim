@@ -234,7 +234,7 @@ export default function AcademicPrograms() {
                 >
                   <div
                     className={`w-full min-h-[120px] space-y-[6px] flex flex-col items-center justify-center shadow-2xl text-white flex-shrink-0 transition-colors duration-300 ${
-                      activeVideo === index ? "bg-red-600" : "bg-mainBlue"
+                      activeVideo === index ? "bg-red-600" : "bg-brandPurple"
                     }`}
                   >
                     <div className="flex items-center justify-center mb-1">
@@ -295,8 +295,8 @@ export default function AcademicPrograms() {
               <div className="bg-red-600 text-white mt-8 h-11 flex items-center px-4 hover:bg-red-700">
                 Know More
               </div>
-              <div className="bg-mainBlue text-white mt-8 h-11 flex items-center px-4">
-                <ArrowRight className="w-4 bg-mainBlue h-4 transition-transform group-hover:translate-x-1" />
+              <div className="bg-brandPurple text-white mt-8 h-11 flex items-center px-4">
+                <ArrowRight className="w-4 bg-brandPurple h-4 transition-transform group-hover:translate-x-1" />
               </div>
             </Link>
             <a href={features[activeVideo].link1} target="_blank">

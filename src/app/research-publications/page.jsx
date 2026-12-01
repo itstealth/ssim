@@ -164,7 +164,7 @@ export default function ResearchPage() {
               href={tab.external.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center justify-center rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] px-7 py-3 text-[14px] font-semibold text-white transition-transform hover:-translate-y-0.5"
+              className="inline-flex shrink-0 items-center justify-center rounded-full bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple px-7 py-3 text-[14px] font-semibold text-white transition-transform hover:-translate-y-0.5"
             >
               Visit Sugyaan &rarr;
             </a>

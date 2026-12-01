@@ -62,13 +62,13 @@ export default function VisionMission() {
               {/* Vision Section */}
               <div className="relative">
                 <div className="flex items-center justify-center lg:justify-start gap-2 mb-6">
-                  <div className="h-1 w-12 bg-mainBlue" />
+                  <div className="h-1 w-12 bg-brandPurple" />
                   <h2 className="text-3xl md:text-4xl font-bold">
                     Our Vision
                   </h2>
                 </div>
                 <div className="relative bg-gradient-to-br from-purple-50 via-purple-100/50 to-purple-50 rounded-2xl p-6 md:p-8 border-2 border-purple-200/50 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                  <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-mainBlue/5 to-transparent rounded-2xl"></div>
+                  <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-brandPurple/5 to-transparent rounded-2xl"></div>
                   <p className="relative text-mainBlue text-lg sm:text-xl md:text-2xl font-semibold leading-relaxed text-center lg:text-left italic">
                     "To be a Premier Management Institute significantly contributing to Corporate World and Society."
                   </p>
@@ -80,7 +80,7 @@ export default function VisionMission() {
               {/* Mission Section */}
               <div>
                 <div className="flex items-center justify-center lg:justify-start gap-2 mb-6">
-                  <div className="h-1 w-12 bg-mainBlue" />
+                  <div className="h-1 w-12 bg-brandPurple" />
                   <h2 className="text-3xl md:text-4xl font-bold">
                     Our Mission
                   </h2>
@@ -88,7 +88,7 @@ export default function VisionMission() {
                 <div className="space-y-4 md:space-y-5">
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
-                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-mainBlue transition-colors duration-300">
+                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
                         <span className="text-mainBlue group-hover:text-white font-bold text-lg">1</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
@@ -98,7 +98,7 @@ export default function VisionMission() {
                   </div>
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
-                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-mainBlue transition-colors duration-300">
+                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
                         <span className="text-mainBlue group-hover:text-white font-bold text-lg">2</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
@@ -108,7 +108,7 @@ export default function VisionMission() {
                   </div>
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
-                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-mainBlue transition-colors duration-300">
+                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
                         <span className="text-mainBlue group-hover:text-white font-bold text-lg">3</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
@@ -118,7 +118,7 @@ export default function VisionMission() {
                   </div>
                   <div className="group bg-white border-l-4 border-mainBlue rounded-r-lg p-5 md:p-6 shadow-md hover:shadow-lg transition-all duration-300 hover:border-purple-600 hover:-translate-x-1">
                     <div className="flex items-start gap-4">
-                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-mainBlue transition-colors duration-300">
+                      <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center group-hover:bg-brandPurple transition-colors duration-300">
                         <span className="text-mainBlue group-hover:text-white font-bold text-lg">4</span>
                       </div>
                       <p className="text-zinc-700 text-base sm:text-lg leading-relaxed font-medium pt-1">
@@ -134,9 +134,9 @@ export default function VisionMission() {
           {/* Core Values Section */}
           <div className="mt-20 md:mt-28">
             <div className="flex items-center justify-center gap-2 mb-10">
-              <div className="h-1 w-12 bg-mainBlue" />
+              <div className="h-1 w-12 bg-brandPurple" />
               <h2 className="text-3xl md:text-4xl font-bold">Core Values</h2>
-              <div className="h-1 w-12 bg-mainBlue" />
+              <div className="h-1 w-12 bg-brandPurple" />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
               {[
@@ -175,9 +175,9 @@ export default function VisionMission() {
                   key={title}
                   className="group relative bg-white rounded-2xl p-6 md:p-7 border border-purple-100 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden"
                 >
-                  <div className="absolute inset-0 bg-gradient-to-br from-purple-50/60 via-transparent to-mainBlue/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
+                  <div className="absolute inset-0 bg-gradient-to-br from-purple-50/60 via-transparent to-brandPurple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
                   <div className="relative flex flex-col gap-3">
-                    <div className="w-12 h-12 rounded-xl bg-purple-100 group-hover:bg-mainBlue flex items-center justify-center text-2xl transition-colors duration-300">
+                    <div className="w-12 h-12 rounded-xl bg-purple-100 group-hover:bg-brandPurple flex items-center justify-center text-2xl transition-colors duration-300">
                       {icon}
                     </div>
                     <h3 className="text-base md:text-lg font-semibold text-zinc-800 group-hover:text-mainBlue transition-colors duration-300 leading-snug">
@@ -187,7 +187,7 @@ export default function VisionMission() {
                       {desc}
                     </p>
                   </div>
-                  <div className="absolute bottom-0 left-0 h-1 w-0 group-hover:w-full bg-mainBlue transition-all duration-500 rounded-b-2xl" />
+                  <div className="absolute bottom-0 left-0 h-1 w-0 group-hover:w-full bg-brandPurple transition-all duration-500 rounded-b-2xl" />
                 </div>
               ))}
             </div>

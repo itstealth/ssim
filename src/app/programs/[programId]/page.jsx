@@ -246,7 +246,7 @@ const KeyInformation = ({ info }) => {
               }`}
             >
               <CardContent className="p-6 flex items-start space-x-4">
-                <div className="bg-mainBlue rounded-full p-3 flex-shrink-0">
+                <div className="bg-brandPurple rounded-full p-3 flex-shrink-0">
                   <Icon className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div className="min-w-0">
@@ -464,7 +464,7 @@ const Differentiators = ({ differentiators, programId }) => {
           return (
             <Card key={index} className="overflow-hidden">
               <CardHeader className="flex flex-row items-center space-x-4 pb-2">
-                <div className="bg-mainBlue rounded-full p-2">
+                <div className="bg-brandPurple rounded-full p-2">
                   <Icon className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <CardTitle className="text-red-600">{diff.title}</CardTitle>
@@ -526,7 +526,7 @@ const ProgramContentSection = ({ section }) => {
           {section.items.map((item, index) => (
             <Card key={index} className="overflow-hidden">
               <CardHeader className="flex flex-row items-center space-x-4 pb-2">
-                <div className="bg-mainBlue rounded-full p-2">
+                <div className="bg-brandPurple rounded-full p-2">
                   <Icon className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <CardTitle className="text-red-600">{item.title}</CardTitle>
@@ -1301,7 +1301,7 @@ const ProgramsOverview = ({ params }) => {
             setShowComparison(!showComparison);
             if (!isDesktop) setSidebarOpen(false);
           }}
-          className="w-full sm:flex-1 bg-gradient-to-r from-mainBlue via-[#2f65ca] to-mainBlue text-white hover:bg-mainBlue/80"
+          className="w-full sm:flex-1 bg-gradient-to-r from-brandPurple via-[#2f65ca] to-brandPurple text-white hover:bg-brandPurple/80"
         >
           {showComparison ? "Hide Comparison" : "Compare Programs"}
         </Button> */}
@@ -1377,7 +1377,7 @@ const ProgramsOverview = ({ params }) => {
                       <TabsTrigger
                         key={program.id}
                         value={program.id}
-                        className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-mainBlue data-[state=active]:text-primary-foreground transition-all duration-300"
+                        className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-brandPurple data-[state=active]:text-primary-foreground transition-all duration-300"
                       >
                         {program.name}
                       </TabsTrigger>
@@ -1404,7 +1404,7 @@ const ProgramsOverview = ({ params }) => {
                       <TabsTrigger
                         key={program.id}
                         value={program.id}
-                        className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-mainBlue data-[state=active]:text-primary-foreground transition-all duration-300"
+                        className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-brandPurple data-[state=active]:text-primary-foreground transition-all duration-300"
                       >
                         {program.name}
                       </TabsTrigger>

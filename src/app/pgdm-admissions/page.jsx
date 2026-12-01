@@ -407,7 +407,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 
 {/*  PLACEMENTS  */}
-<section className="py-12 md:py-16 px-4 md:px-10 bg-[#091D47]">
+<section className="py-12 md:py-16 px-4 md:px-10 bg-brandPurple">
   <div className="max-w-6xl mx-auto">
     <div className="text-center mb-8 reveal">
       <p className="text-xs font-bold uppercase tracking-widest text-gold-light mb-2">Placements</p>

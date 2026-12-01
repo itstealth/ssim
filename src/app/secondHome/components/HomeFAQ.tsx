@@ -29,7 +29,7 @@ const faqs = [
               key={spec}
               className="flex items-center gap-2 text-[13.5px] text-slate-700"
             >
-              <span className="w-5 h-5 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] flex items-center justify-center text-white text-[10px] font-bold flex-shrink-0">
+              <span className="w-5 h-5 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple flex items-center justify-center text-white text-[10px] font-bold flex-shrink-0">
                 ✓
               </span>
               {spec}
@@ -107,7 +107,7 @@ const faqs = [
             },
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-3">
-              <span className="w-6 h-6 rounded-full bg-gradient-to-br from-purple-700 to-[#1B50EC] flex items-center justify-center text-white text-[11px] font-bold flex-shrink-0 mt-0.5">
+              <span className="w-6 h-6 rounded-full bg-gradient-to-br from-purple-700 to-brandPurple flex items-center justify-center text-white text-[11px] font-bold flex-shrink-0 mt-0.5">
                 {i + 1}
               </span>
               <div>
@@ -218,7 +218,7 @@ export default function HomeFAQ() {
                 <span
                   className={`w-10 h-10 rounded-xl flex items-center justify-center text-xl flex-shrink-0 transition-all duration-300 ${
                     openIndex === i
-                      ? "bg-gradient-to-br from-purple-700 to-[#1B50EC] shadow-[0_8px_20px_rgba(107,33,168,0.25)]"
+                      ? "bg-gradient-to-br from-purple-700 to-brandPurple shadow-[0_8px_20px_rgba(107,33,168,0.25)]"
                       : "bg-slate-100"
                   }`}
                 >
@@ -283,7 +283,7 @@ export default function HomeFAQ() {
           ))}
 
           {/* CTA strip */}
-          <div className="rounded-2xl bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC] p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="rounded-2xl bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <p className="text-white font-semibold text-[15px]">
                 Still have questions?

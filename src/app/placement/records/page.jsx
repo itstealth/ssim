@@ -365,7 +365,7 @@ export default function PlacementSection() {
                   <TabsTrigger
                     key={program.id}
                     value={program.id}
-                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-mainBlue data-[state=active]:text-primary-foreground transition-all duration-300 font-medium"
+                    className="flex-grow sm:flex-grow text-sm sm:text-base px-4 py-2 h-auto data-[state=active]:bg-brandPurple data-[state=active]:text-primary-foreground transition-all duration-300 font-medium"
                   >
                     {program.name}
                   </TabsTrigger>
@@ -490,7 +490,7 @@ export default function PlacementSection() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
             <Card className="group hover:shadow-lg hover:translate-y-[-10px] transition-all duration-200 hover:border-primary/20">
               <CardHeader className="pb-2 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-mainBlue flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-lg bg-brandPurple flex items-center justify-center group-hover:scale-110 transition-transform">
                   <IndianRupee className="w-6 h-6 text-white" />
                 </div>
                 <div>
@@ -505,7 +505,7 @@ export default function PlacementSection() {
             </Card>
             <Card className="group hover:shadow-lg hover:translate-y-[-10px] transition-all duration-200 hover:border-primary/20">
               <CardHeader className="pb-2 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-mainBlue flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-lg bg-brandPurple flex items-center justify-center group-hover:scale-110 transition-transform">
                   <TrendingUpIcon className="w-6 h-6 text-white" />
                 </div>
                 <div>
@@ -520,7 +520,7 @@ export default function PlacementSection() {
             </Card>
             <Card className="group hover:shadow-lg hover:translate-y-[-10px] transition-all duration-200 hover:border-primary/20">
               <CardHeader className="pb-2 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-mainBlue flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-lg bg-brandPurple flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Rocket className="w-6 h-6 text-white" />
                 </div>
                 <div>
@@ -535,7 +535,7 @@ export default function PlacementSection() {
             </Card>
             <Card className="group hover:shadow-lg hover:translate-y-[-10px] transition-all duration-200 hover:border-primary/20">
               <CardHeader className="pb-2 space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-mainBlue flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-lg bg-brandPurple flex items-center justify-center group-hover:scale-110 transition-transform">
                   <BuildingOffice2Icon className="w-6 h-6 text-white" />
                 </div>
                 <div>
@@ -550,7 +550,7 @@ export default function PlacementSection() {
             </Card>
             {/* <Card className="group hover:shadow-lg hover:translate-y-[-10px] transition-all duration-200 hover:border-primary/20">
                   <CardHeader className="pb-2 space-y-4">
-                    <div className="w-12 h-12 rounded-lg bg-mainBlue flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <div className="w-12 h-12 rounded-lg bg-brandPurple flex items-center justify-center group-hover:scale-110 transition-transform">
                       <PercentIcon className="w-6 h-6 text-white" />
                     </div>
                     <div>

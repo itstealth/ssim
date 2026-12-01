@@ -106,7 +106,7 @@ function SsimStories() {
 
   return (
     <>
-      <div className="w-full bg-mainBlue flex flex-col items-center justify-center p-4 pb-10 sm:p-8 sm:pb-14">
+      <div className="w-full bg-brandPurple flex flex-col items-center justify-center p-4 pb-10 sm:p-8 sm:pb-14">
         <WordPullUp
           words="SSIM Stories"
           className="tracking-tigh sm:text-left mt-8 md:mb-6 text-white text-3xl md:text-4xl font-bold text-center mb-8 sm:!mb-12"

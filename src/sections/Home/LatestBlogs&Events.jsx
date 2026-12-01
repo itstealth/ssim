@@ -74,8 +74,8 @@ export default function LatestBlogsAndEvents() {
             <div className="bg-red-600 mt-8 h-11 flex items-center pl-8 pr-4 hover:bg-red-700">
               View All Blogs
             </div>
-            <div className="bg-mainBlue mt-8 h-11 flex items-center px-4">
-              <ArrowRight className="w-4 bg-mainBlue h-4 transition-transform group-hover:translate-x-1" />
+            <div className="bg-brandPurple mt-8 h-11 flex items-center px-4">
+              <ArrowRight className="w-4 bg-brandPurple h-4 transition-transform group-hover:translate-x-1" />
             </div>
           </Button>
         </Link> */}
@@ -94,7 +94,7 @@ const EventCard = ({ id, image, title, date }) => {
           className="object-cover h-full xs:h-32 xs:aspect-video"
         />
         <div className="flex flex-col items-start p-5 xs:p-0 justify-center flex-grow gap-2 sm:gap-3 ml-2">
-          <span className="hidden xs:block top-0 px-4 py-1 text-xs sm:text-sm font-semibold tracking-wide text-white w-fit sm:mx-0 bg-mainBlue">
+          <span className="hidden xs:block top-0 px-4 py-1 text-xs sm:text-sm font-semibold tracking-wide text-white w-fit sm:mx-0 bg-brandPurple">
             Trending
           </span>
           <p className="flex items-center mr-2 text-xs sm:text-lg font-semibold text-red-600">
@@ -136,7 +136,7 @@ const FirstBlog = ({ post }) => {
               />
 
               <div className="space-y-1 mt-5">
-                <span className="top-0 px-4 py-1 mt-5 mx-auto text-sm font-semibold tracking-wide text-white sm:text-lg w-fit sm:mx-0 bg-mainBlue ">
+                <span className="top-0 px-4 py-1 mt-5 mx-auto text-sm font-semibold tracking-wide text-white sm:text-lg w-fit sm:mx-0 bg-brandPurple ">
                   Trending
                 </span>
 

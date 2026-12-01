@@ -20,7 +20,8 @@ module.exports = {
 				gold:  { DEFAULT:'#C9971A', light:'#E8B931', pale:'#FDF8EE' },
 				ssred: { DEFAULT:'#C0392B', dark:'#A93226' },
 				mist:  '#F4F6FB',
-				mainBlue: '#7e22ce',
+				mainBlue: '#400F60',
+				brandPurple: '#400F60',
 				'brand-blue': '#1B50EC',
 				// Second Home Purple Color Scheme
 				purple: {

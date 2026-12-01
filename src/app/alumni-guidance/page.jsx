@@ -13,7 +13,7 @@ const Page = () => {
 
   return (
     <>
-      <div className="relative z-10 h-full sm:h-[560px] sm:pt-20 py-12 text-white bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC]">
+      <div className="relative z-10 h-full sm:h-[560px] sm:pt-20 py-12 text-white bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple">
         <div className="relative z-10 mx-auto max-w-7xl text-center">
           <h1 className="text-4xl font-bold md:text-5xl max-w-[678px] mx-auto">
             SSIM Student-Alumni Community
@@ -24,7 +24,7 @@ const Page = () => {
           <button
             type="button"
             onClick={() => setIsIntroOpen(true)}
-            className="mt-8 inline-block rounded-full bg-mainBlue px-6 py-3 text-white"
+            className="mt-8 inline-block rounded-full bg-brandPurple px-6 py-3 text-white"
           >
             <span className="flex items-center">
               <svg
@@ -257,7 +257,7 @@ const AddingValues = () => {
               </ul>
               <a
                 href="https://ags.univariety.com/user/SSIM/login"
-                className="mt-6 bg-mainBlue text-white px-6 py-2 rounded-full hover:bg-purple-800 inline-block transition-colors"
+                className="mt-6 bg-brandPurple text-white px-6 py-2 rounded-full hover:bg-purple-800 inline-block transition-colors"
               >
                 Sign Up
               </a>
@@ -324,7 +324,7 @@ const GivingBack = () => {
               <p className="mt-4 text-gray-600">{item.description}</p>
               <a
                 href="https://ags.univariety.com/user/SSIM/login"
-                className="mt-6 bg-mainBlue text-white px-6 py-2 rounded-full hover:bg-mainBlue inline-block transition-colors"
+                className="mt-6 bg-brandPurple text-white px-6 py-2 rounded-full hover:bg-brandPurple inline-block transition-colors"
               >
                 I am Interested
               </a>

@@ -12,9 +12,9 @@ export const secondHomeTheme = {
   surfaceLift:
     'transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_60px_rgba(16,34,105,0.12)]',
   accentGradient:
-    'bg-gradient-to-r from-purple-700 via-purple-600 to-[#1B50EC]',
+    'bg-gradient-to-r from-purple-700 via-purple-600 to-brandPurple',
   accentGradientSoft:
-    'bg-gradient-to-r from-purple-700/90 via-purple-600/90 to-[#1B50EC]/90',
+    'bg-gradient-to-r from-purple-700/90 via-purple-600/90 to-brandPurple/90',
   shell:
     'relative home-shell',
   shellMuted:

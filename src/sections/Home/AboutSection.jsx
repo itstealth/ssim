@@ -290,7 +290,7 @@ export default function AboutSection() {
                     <div className="bg-red-600 h-11 flex items-center pl-6 pr-4 hover:bg-red-700 text-white">
                       {isExpanded ? "Read Less" : "Read More"}
                     </div>
-                    <div className="bg-mainBlue h-11 flex items-center px-4 text-white">
+                    <div className="bg-brandPurple h-11 flex items-center px-4 text-white">
                       {isExpanded ? (
                         <ChevronUp className="h-4 w-4" />
                       ) : (
@@ -352,8 +352,8 @@ export default function AboutSection() {
                   <div className="bg-red-600 mt-8 h-11 flex items-center pl-8 pr-4 hover:bg-red-700">
                     Learn More About SSIM
                   </div>
-                  <div className="bg-mainBlue mt-8 h-11 flex items-center px-4">
-                    <ArrowRight className="w-4 bg-mainBlue h-4 transition-transform group-hover:translate-x-1" />
+                  <div className="bg-brandPurple mt-8 h-11 flex items-center px-4">
+                    <ArrowRight className="w-4 bg-brandPurple h-4 transition-transform group-hover:translate-x-1" />
                   </div>
                 </Button>
               </Link>

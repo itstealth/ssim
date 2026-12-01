@@ -1291,7 +1291,7 @@ export default function LifeAtSsim() {
                 className={cn(
                   "min-h-11 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-[#4239c4] focus:ring-offset-2",
                   isActive
-                    ? "bg-[#171b5b] text-white shadow-md"
+                    ? "bg-brandPurple text-white shadow-md"
                     : "bg-white text-slate-600 hover:bg-[#ecebff] hover:text-[#4239c4]"
                 )}
               >

@@ -29,7 +29,7 @@ const SKIP_SELECTOR = [
 // heavily in gradients) are handled separately by real luminance math,
 // since a name-based regex can't judge how dark an arbitrary hex is.
 const DARK_CLASS_PATTERN =
-  /\b(?:bg|from|via|to)-(?:black|mainBlue|primary|navy(?:-(?:deep|light))?|[a-z]+-(?:7|8|9)\d{2})\b/i;
+  /\b(?:bg|from|via|to)-(?:black|brandPurple|mainBlue|primary|navy(?:-(?:deep|light))?|[a-z]+-(?:7|8|9)\d{2})\b/i;
 
 const ARBITRARY_HEX_PATTERN = /(?:bg|from|via|to)-\[#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})\]/g;
 

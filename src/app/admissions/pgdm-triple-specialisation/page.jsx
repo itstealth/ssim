@@ -308,7 +308,7 @@ const NavContent = ({ activeSection, setActiveSection, sections }) => (
           className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-left transition-colors
             ${
               activeSection === section.id
-                ? "bg-mainBlue text-white"
+                ? "bg-brandPurple text-white"
                 : "hover:bg-muted text-red-600"
             }`}
         >
@@ -348,7 +348,7 @@ const EnquireDialog = ({ isOpen, setIsOpen }) => (
         <DialogFooter>
           <Button
             type="submit"
-            className="bg-mainBlue hover:bg-mainBlue/80 text-white"
+            className="bg-brandPurple hover:bg-brandPurple/80 text-white"
           >
             Download Now
           </Button>
@@ -499,13 +499,13 @@ const ProgramsOffered = () => (
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead className="bg-[#002f87] text-white text-lg">
+            <TableHead className="bg-brandPurple text-white text-lg">
               Major
             </TableHead>
-            <TableHead className="bg-[#002f87] text-white text-lg">
+            <TableHead className="bg-brandPurple text-white text-lg">
               Minor
             </TableHead>
-            <TableHead className="bg-[#002f87] text-white text-lg">
+            <TableHead className="bg-brandPurple text-white text-lg">
               Sectoral
             </TableHead>
           </TableRow>
@@ -590,10 +590,10 @@ const Fees = () => (
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-[250px] bg-[#002f87] text-white text-lg">
+                  <TableHead className="w-[250px] bg-brandPurple text-white text-lg">
                     Payment Type
                   </TableHead>
-                  <TableHead className="bg-[#002f87] text-white text-lg">
+                  <TableHead className="bg-brandPurple text-white text-lg">
                     Amount
                   </TableHead>
                 </TableRow>
@@ -637,10 +637,10 @@ const Fees = () => (
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="bg-[#002f87] text-white text-lg">
+                  <TableHead className="bg-brandPurple text-white text-lg">
                     Distance
                   </TableHead>
-                  <TableHead className="bg-[#002f87] text-white text-lg">
+                  <TableHead className="bg-brandPurple text-white text-lg">
                     Amount (Per Annum)
                   </TableHead>
                 </TableRow>
@@ -670,10 +670,10 @@ const Fees = () => (
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="bg-[#002f87] text-white text-lg">
+                  <TableHead className="bg-brandPurple text-white text-lg">
                     Room Type
                   </TableHead>
-                  <TableHead className="bg-[#002f87] text-white text-lg">
+                  <TableHead className="bg-brandPurple text-white text-lg">
                     Fee Per Annum
                   </TableHead>
                 </TableRow>
@@ -698,7 +698,7 @@ const Fees = () => (
         </div>
 
         {/* Important Notes */}
-        <div className="bg-[#002f87]/5 p-4 rounded-lg space-y-2">
+        <div className="bg-brandPurple/5 p-4 rounded-lg space-y-2">
           <h4 className="font-semibold !text-black text-lg">
             Important Notes:
           </h4>
@@ -764,7 +764,7 @@ const Brochure = ({ setIsEnquireOpen }) => (
         <Button
           size="lg"
           onClick={() => setIsEnquireOpen(true)}
-          className="w-full bg-mainBlue hover:bg-mainBlue/80 text-white"
+          className="w-full bg-brandPurple hover:bg-brandPurple/80 text-white"
         >
           <BookOpen className="mr-2 h-4 w-4" />
           Download Brochure
@@ -793,7 +793,7 @@ const Apply = () => (
         <a target="_blank" href="https://apply.ssim.ac.in">
           <Button
             size="lg"
-            className="w-full bg-mainBlue hover:bg-mainBlue/80 text-white"
+            className="w-full bg-brandPurple hover:bg-brandPurple/80 text-white"
           >
             Begin Application
           </Button>

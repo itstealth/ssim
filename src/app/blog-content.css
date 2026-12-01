@@ -349,7 +349,7 @@
 .blog-content a[href*=".pptx"],
 .blog-content a[href*="/documents/"] {
   @apply inline-flex items-center gap-2 px-4 py-3 my-4;
-  @apply bg-blue border-2 border-[#1B50EC] rounded-lg;
+  @apply bg-brandPurple border-2 border-[#1B50EC] rounded-lg;
   @apply text-blue font-semibold no-underline;
   @apply transition-all duration-200;
   @apply hover:opacity-90 hover:border-[#1B50EC] hover:shadow-md;
@@ -447,8 +447,8 @@
 .blog-content .table-scroll-container table thead,
 .blog-content .blog-table thead,
 .blog-content table thead {
-  background-color: #002F87 !important;
-  background: #002F87 !important;
+  background-color: #400F60 !important;
+  background: #400F60 !important;
 }
 
 .blog-content .blog-table-header,
@@ -456,8 +456,8 @@
 .blog-content .table-scroll-container table thead,
 .blog-content .blog-table thead,
 .blog-content table thead {
-  background-color: #002F87 !important;
-  background: #002F87 !important;
+  background-color: #400F60 !important;
+  background: #400F60 !important;
 }
 
 .blog-content .blog-table-header-row,
@@ -465,8 +465,8 @@
 .blog-content .table-scroll-container table thead tr,
 .blog-content .blog-table thead tr,
 .blog-content table thead tr {
-  background-color: #002F87 !important;
-  background: #002F87 !important;
+  background-color: #400F60 !important;
+  background: #400F60 !important;
 }
 
 .blog-content .blog-table-header-cell,
@@ -474,8 +474,8 @@
 .blog-content .table-scroll-container table thead th,
 .blog-content .blog-table thead th,
 .blog-content table thead th {
-  background-color: #002F87 !important;
-  background: #002F87 !important;
+  background-color: #400F60 !important;
+  background: #400F60 !important;
   color: #ffffff !important;
 }
 
@@ -516,8 +516,8 @@
 .blog-content .table-scroll-container table thead tr:hover,
 .blog-content .blog-table thead tr:hover,
 .blog-content table thead tr:hover {
-  background-color: #002F87 !important;
-  background: #002F87 !important;
+  background-color: #400F60 !important;
+  background: #400F60 !important;
 }
 
 .blog-content pre,

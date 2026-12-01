@@ -179,7 +179,7 @@ export default function FPMScholarships() {
           className="mb-12"
         >
           <Card className="border-none shadow-lg">
-            <CardHeader className="bg-[#002f87] text-white rounded-t-lg">
+            <CardHeader className="bg-brandPurple text-white rounded-t-lg">
               <CardTitle className="text-xl font-bold">
                 Key Conditions for Stipend Eligibility
               </CardTitle>
@@ -283,7 +283,7 @@ export default function FPMScholarships() {
             </h2>
           </div>
           <Card className="border-none shadow-lg">
-            <CardHeader className="bg-[#002f87] text-yellow-400 rounded-t-lg">
+            <CardHeader className="bg-brandPurple text-yellow-400 rounded-t-lg">
               <CardTitle className="text-xl font-bold">
                 Tuition Fee Exemption & Fees Payable
               </CardTitle>

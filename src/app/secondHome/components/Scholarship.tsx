@@ -40,7 +40,7 @@ export default function Scholarship() {
 
       <div className="mx-auto mt-8 grid max-w-7xl gap-6 xl:grid-cols-[1.35fr_0.65fr]">
         <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
-          <div className="bg-gradient-to-r from-purple-700 to-[#1B50EC] px-5 py-4 text-white">
+          <div className="bg-gradient-to-r from-purple-700 to-brandPurple px-5 py-4 text-white">
             <h3 className="text-base font-bold">Admission Merit Scholarships</h3>
           </div>
           <Table
@@ -50,7 +50,7 @@ export default function Scholarship() {
           <p className="px-4 py-3 text-xs text-slate-600">CAT/XAT figures are percentiles; MAT/ATMA figures are scores; CMAT and ICET figures are ranks. Amounts are in INR.</p>
         </div>
         <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
-          <div className="bg-gradient-to-r from-purple-700 to-[#1B50EC] px-5 py-4 text-white">
+          <div className="bg-gradient-to-r from-purple-700 to-brandPurple px-5 py-4 text-white">
             <h3 className="text-base font-bold">Academic Excellence Scholarships</h3>
             <p className="text-xs text-white/80">Term-rank awards listed in the brochure</p>
           </div>

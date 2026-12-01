@@ -86,7 +86,7 @@ export default function ConclavePopup() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="p-4 bg-[#002f87] flex flex-col sm:flex-row gap-3 justify-center items-center">
+          <div className="p-4 bg-brandPurple flex flex-col sm:flex-row gap-3 justify-center items-center">
             <Button
               onClick={handleRegister}
               className="bg-[#D8BB35] text-white hover:bg-[#D8BB35]/90 rounded-full px-8 py-2.5 w-full sm:w-auto min-w-[160px] transition-all duration-200 shadow-md hover:shadow-lg font-semibold"

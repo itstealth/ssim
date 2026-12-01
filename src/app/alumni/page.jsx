@@ -334,7 +334,7 @@ const AlumniSection = () => {
             <div className="overflow-x-auto pb-2">
               <div className="min-w-[800px]">
                 {/* Header row */}
-                <div className="grid grid-cols-[2fr_1fr_2fr_1.5fr_1fr] gap-4 mb-4 px-6 py-3 bg-mainBlue text-white rounded-lg font-medium text-sm">
+                <div className="grid grid-cols-[2fr_1fr_2fr_1.5fr_1fr] gap-4 mb-4 px-6 py-3 bg-brandPurple text-white rounded-lg font-medium text-sm">
                   <div className="text-nowrap">Name</div>
                   <div className="text-nowrap">Batch</div>
                   <div className="text-nowrap">Designation</div>
