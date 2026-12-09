@@ -24,6 +24,8 @@ import { BlogCTA } from "@/components/blog/BlogCTA";
 import { MidContentCTA } from "@/components/blog/MidContentCTA";
 import { AuthorBio } from "@/components/blog/AuthorBio";
 import { RecommendedPosts } from "@/components/blog/RecommendedPosts";
+import { BlogFaq } from "@/components/blog/BlogFaq";
+import { extractFaqSection } from "@/lib/blog-faq";
 import { toHashName } from "@/lib/hash-name";
 
 const mapBlogPost = (post) => {
@@ -425,7 +427,17 @@ export default function BlogDetail({ initialPost }) {
   const processedContent = useMemo(() => {
     if (!contentWithoutToc) return [];
 
-    const content = contentWithoutToc;
+    // Pull the FAQ block out so it renders as a designed accordion.
+    const faqSection = extractFaqSection(contentWithoutToc);
+    const content = faqSection ? faqSection.before : contentWithoutToc;
+    const withFaq = (parts) => {
+      if (!faqSection) return parts;
+      return [
+        ...parts,
+        { type: "faq", faq: faqSection.faq, key: "faq" },
+        ...(faqSection.after.trim() ? expandTables(faqSection.after, "post-faq") : []),
+      ];
+    };
 
     // Find the position right after the 3rd </p> in the entire content
     const pCloseRegex = /<\/p>/gi;
@@ -441,18 +453,8 @@ export default function BlogDetail({ initialPost }) {
       }
     }
 
-    // If there aren't 3 paragraphs, just render the whole content without CTA
-    if (insertPos === -1) {
-      return [{ type: "html", content, key: "main-chunk-0" }];
-    }
-
-    const before = content.substring(0, insertPos);
-    const after = content.substring(insertPos);
-
-    const parts = [];
-
     // Helper to expand an HTML segment into table + html parts (no CTA injection)
-    const expandTables = (html, keyPrefix) => {
+    function expandTables(html, keyPrefix) {
       if (!html.includes("<table") && !html.includes("<TABLE")) {
         return [{ type: "html", content: html, key: `${keyPrefix}-0` }];
       }
@@ -475,14 +477,23 @@ export default function BlogDetail({ initialPost }) {
         if (rest.trim()) result.push({ type: "html", content: rest, key: `${keyPrefix}-h${tIdx}` });
       }
       return result.length > 0 ? result : [{ type: "html", content: html, key: `${keyPrefix}-0` }];
-    };
+    }
 
+    // If there aren't 3 paragraphs, just render the whole content without CTA
+    if (insertPos === -1) {
+      return withFaq(expandTables(content, "main-chunk"));
+    }
+
+    const before = content.substring(0, insertPos);
+    const after = content.substring(insertPos);
+
+    const parts = [];
     if (before.trim()) parts.push(...expandTables(before, "before"));
     parts.push({ type: "cta", key: "mid-cta" });
     if (after.trim()) parts.push(...expandTables(after, "after"));
 
-    return parts;
-  }, [blog?.content]);
+    return withFaq(parts);
+  }, [contentWithoutToc]);
 
   // Build schema data before any conditional returns to keep hook order stable
   const blogSchema = useMemo(() => {
@@ -636,23 +647,6 @@ export default function BlogDetail({ initialPost }) {
                 />
               </div>
 
-              <a
-                href="https://apply.ssim.ac.in"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Apply for SSIM PGDM programmes"
-                className="mx-auto block w-full max-w-sm overflow-hidden rounded-2xl shadow-lg lg:hidden"
-              >
-                <Image
-                  src="/blog/ssim-global-management-admissions-2027.jpeg"
-                  alt="SSIM PGDM admissions 2027–2029"
-                  width={832}
-                  height={1248}
-                  sizes="(max-width: 640px) calc(100vw - 2rem), 384px"
-                  className="h-auto w-full"
-                />
-              </a>
-
               {tocHtml && (
                 <div className="w-full rounded-2xl bg-white p-4 sm:p-5 shadow-md border border-slate-200/80 text-sm blog-content sidebar-toc-only mobile-toc-hide-title">
                   <button
@@ -685,6 +679,7 @@ export default function BlogDetail({ initialPost }) {
                   <div className="blog-content main-content-no-toc">
                     {processedContent.map((part) => {
                       if (part.type === "cta") return <MidContentCTA key={part.key} />;
+                      if (part.type === "faq") return <BlogFaq key={part.key} faq={part.faq} />;
                       if (part.type === "table") {
                         if (typeof window === "undefined")
                           return <div key={part.key} dangerouslySetInnerHTML={{ __html: part.content }} />;
@@ -758,7 +753,23 @@ export default function BlogDetail({ initialPost }) {
 
               <AuthorBio />
               <BlogCTA />
-              <div className="lg:hidden">
+              <div className="space-y-8 lg:hidden">
+                <a
+                  href="https://apply.ssim.ac.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Apply for SSIM PGDM programmes"
+                  className="mx-auto block w-full max-w-sm overflow-hidden rounded-2xl shadow-lg"
+                >
+                  <Image
+                    src="/blog/ssim-global-management-admissions-2027.jpeg"
+                    alt="SSIM PGDM admissions 2027–2029"
+                    width={832}
+                    height={1248}
+                    sizes="(max-width: 640px) calc(100vw - 2rem), 384px"
+                    className="h-auto w-full"
+                  />
+                </a>
                 <RecommendedPosts currentSlug={blog.slug} />
               </div>
             </article>
