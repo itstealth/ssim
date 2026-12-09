@@ -21,7 +21,7 @@ const fetchAllBlogs = async () => {
   });
 };
 
-export function RecommendedPosts({ currentSlug }) {
+export function RecommendedPosts({ currentSlug, variant = "grid" }) {
   const { data: posts, isError } = useQuery({
     queryKey: ["posts-raw"],
     queryFn: fetchAllBlogs,
@@ -32,9 +32,34 @@ export function RecommendedPosts({ currentSlug }) {
 
   const recommended = (posts || [])
     .filter((p) => p.slug !== currentSlug)
-    .slice(0, 4);
+    .slice(0, variant === "sidebar" ? 8 : 4);
 
   if (!recommended.length) return null;
+
+  if (variant === "sidebar") {
+    return (
+      <section className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-lg">
+        <div className="border-b border-slate-200 px-5 py-4">
+          <h2 className="text-xl font-bold text-brandPurple">Recommended Blogs</h2>
+        </div>
+        <div className="divide-y divide-slate-200">
+          {recommended.map((post) => (
+            <Link
+              key={post.slug}
+              href={`/blog/${post.slug}`}
+              onClick={() => window.scrollTo(0, 0)}
+              className="group block px-5 py-4 transition-colors hover:bg-purple-50"
+            >
+              <p
+                className="text-sm font-semibold leading-5 text-slate-700 transition-colors group-hover:text-brandPurple"
+                dangerouslySetInnerHTML={{ __html: post.title }}
+              />
+            </Link>
+          ))}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="mt-12">

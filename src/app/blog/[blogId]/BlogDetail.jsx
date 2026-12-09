@@ -3,12 +3,12 @@
 import { useState, useMemo, useEffect } from "react";
 import "@/app/blog-content.css";
 import Link from "next/link";
+import Image from "next/image";
 import { ArticleSchema } from "@/components/Schema";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import {
   Table,
   TableBody,
@@ -583,7 +583,7 @@ export default function BlogDetail({ initialPost }) {
       {blogSchema && <ArticleSchema {...blogSchema} />}
 
       <div className="min-h-screen bg-slate-50/50 py-16 sm:py-20">
-        <div className="container mx-auto px-4 max-w-7xl">
+        <div className="container mx-auto max-w-7xl px-4">
           <Button
             variant="ghost"
             className="mb-8 text-purple-600 hover:text-purple-700 hover:bg-purple-50 -ml-2"
@@ -593,170 +593,216 @@ export default function BlogDetail({ initialPost }) {
             Back to Articles
           </Button>
 
-          <article className="space-y-8">
-            <div className="space-y-6">
-              <h1
-                className="text-3xl sm:text-5xl font-bold text-brandPurple leading-tight"
-                dangerouslySetInnerHTML={{ __html: blog.title }}
-              />
+          <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_280px] xl:grid-cols-[minmax(0,1fr)_320px] xl:gap-10">
+            <article className="min-w-0 space-y-8">
+              <header className="space-y-6">
+                <h1
+                  className="text-3xl sm:text-5xl font-bold text-brandPurple leading-tight"
+                  dangerouslySetInnerHTML={{ __html: blog.title }}
+                />
 
-              <div className="flex items-center justify-between flex-wrap gap-4">
-                <div className="flex items-center space-x-4">
-                  <Avatar className="h-12 w-12 border-2 border-purple-100">
-                    <AvatarImage src="/placeholder.svg" alt={blog.authorName} />
-                    <AvatarFallback>{authorInitials}</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold text-slate-900">
-                      {blog.authorName}
-                    </p>
-                    <p className="text-sm text-slate-600">Author</p>
+                <div className="flex items-center justify-between flex-wrap gap-4">
+                  <div className="flex items-center space-x-4">
+                    <Avatar className="h-12 w-12 border-2 border-purple-100">
+                      <AvatarImage src="/placeholder.svg" alt={blog.authorName} />
+                      <AvatarFallback>{authorInitials}</AvatarFallback>
+                    </Avatar>
+                    <div>
+                      <p className="font-semibold text-slate-900">
+                        {blog.authorName}
+                      </p>
+                      <p className="text-sm text-slate-600">Author</p>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-4 text-sm text-slate-600">
+                    <div className="flex items-center">
+                      <Calendar className="h-4 w-4 mr-2" />
+                      {publishDate}
+                    </div>
+                    <div className="flex items-center">
+                      <Clock className="h-4 w-4 mr-2" />
+                      {readTime}
+                    </div>
                   </div>
                 </div>
+              </header>
 
-                <div className="flex items-center space-x-4 text-sm text-slate-600">
-                  <div className="flex items-center">
-                    <Calendar className="h-4 w-4 mr-2" />
-                    {publishDate}
-                  </div>
-                  <div className="flex items-center">
-                    <Clock className="h-4 w-4 mr-2" />
-                    {readTime}
-                  </div>
-                </div>
+              <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden">
+                <img
+                  src={blog.imageUrl}
+                  alt={blog.imageAlt || blog.title}
+                  className="object-cover w-full h-full"
+                />
               </div>
-            </div>
 
-            <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden">
-              <img
-                src={blog.imageUrl}
-                alt={blog.imageAlt || blog.title}
-                className="object-cover w-full h-full"
-              />
-            </div>
+              <a
+                href="https://apply.ssim.ac.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Apply for SSIM PGDM programmes"
+                className="mx-auto block w-full max-w-sm overflow-hidden rounded-2xl shadow-lg lg:hidden"
+              >
+                <Image
+                  src="/blog/ssim-global-management-admissions-2027.jpeg"
+                  alt="SSIM PGDM admissions 2027–2029"
+                  width={832}
+                  height={1248}
+                  sizes="(max-width: 640px) calc(100vw - 2rem), 384px"
+                  className="h-auto w-full"
+                />
+              </a>
 
-            <div className="flex flex-col lg:flex-row gap-8 items-start">
-              {/* Left Sidebar - Sticky TOC (Desktop) */}
               {tocHtml && (
-                <div className="hidden lg:block w-full lg:w-[320px] shrink-0 sticky top-6">
-                  <ScrollArea className="h-[calc(100vh-3rem)] w-full rounded-2xl bg-white border-none shadow-lg text-sm blog-content sidebar-toc-only">
-                    <div dangerouslySetInnerHTML={{ __html: tocHtml }} />
-                  </ScrollArea>
+                <div className="w-full rounded-2xl bg-white p-4 sm:p-5 shadow-md border border-slate-200/80 text-sm blog-content sidebar-toc-only mobile-toc-hide-title">
+                  <button
+                    type="button"
+                    onClick={() => setIsMobileTocOpen((prev) => !prev)}
+                    className="w-full flex items-center justify-between font-bold text-brandPurple text-base focus:outline-none cursor-pointer"
+                    aria-expanded={isMobileTocOpen}
+                  >
+                    <span className="flex items-center gap-2">
+                      <List className="w-5 h-5 text-purple-600" />
+                      <span>Table of Contents</span>
+                    </span>
+                    {isMobileTocOpen ? (
+                      <ChevronUp className="w-5 h-5 text-slate-500 transition-transform duration-200" />
+                    ) : (
+                      <ChevronDown className="w-5 h-5 text-slate-500 transition-transform duration-200" />
+                    )}
+                  </button>
+
+                  {isMobileTocOpen && (
+                    <div className="mt-3 pt-3 border-t border-slate-100 animate-in fade-in duration-200">
+                      <div dangerouslySetInnerHTML={{ __html: tocHtml }} />
+                    </div>
+                  )}
                 </div>
               )}
 
-              {/* Right Main Content */}
-              <div className="w-full flex-1 min-w-0">
-                {/* Mobile / Tablet Collapsible TOC (< lg screens) */}
-                {tocHtml && (
-                  <div className="block lg:hidden w-full mb-6 rounded-2xl bg-white p-4 sm:p-5 shadow-md border border-slate-200/80 text-sm blog-content sidebar-toc-only mobile-toc-hide-title">
-                    <button
-                      type="button"
-                      onClick={() => setIsMobileTocOpen((prev) => !prev)}
-                      className="w-full flex items-center justify-between font-bold text-brandPurple text-base focus:outline-none cursor-pointer"
-                      aria-expanded={isMobileTocOpen}
-                    >
-                      <span className="flex items-center gap-2">
-                        <List className="w-5 h-5 text-purple-600" />
-                        <span>Table of Contents</span>
-                      </span>
-                      {isMobileTocOpen ? (
-                        <ChevronUp className="w-5 h-5 text-slate-500 transition-transform duration-200" />
-                      ) : (
-                        <ChevronDown className="w-5 h-5 text-slate-500 transition-transform duration-200" />
-                      )}
-                    </button>
-
-                    {isMobileTocOpen && (
-                      <div className="mt-3 pt-3 border-t border-slate-100 animate-in fade-in duration-200">
-                        <div dangerouslySetInnerHTML={{ __html: tocHtml }} />
-                      </div>
-                    )}
-                  </div>
-                )}
-
-                <Card className="border-none shadow-lg">
-                  <CardContent className="p-6 sm:p-8 lg:p-12">
-                    <div className="blog-content main-content-no-toc">
-                      {processedContent.map((part) => {
-                        if (part.type === "cta") return <MidContentCTA key={part.key} />;
-                        if (part.type === "table") {
-                          if (typeof window === "undefined")
-                            return <div key={part.key} dangerouslySetInnerHTML={{ __html: part.content }} />;
-                          try {
-                            const parser = new DOMParser();
-                            const doc = parser.parseFromString(part.content, "text/html");
-                            const tableEl = doc.querySelector("table");
-                            if (!tableEl)
-                              return (
-                                <div
-                                  key={part.key}
-                                  dangerouslySetInnerHTML={{ __html: part.content }}
-                                />
-                              );
-                            return <div key={part.key}>{convertTableToComponent(tableEl)}</div>;
-                          } catch {
+              <Card className="border-none shadow-lg">
+                <CardContent className="p-6 sm:p-8 lg:p-10 xl:p-12">
+                  <div className="blog-content main-content-no-toc">
+                    {processedContent.map((part) => {
+                      if (part.type === "cta") return <MidContentCTA key={part.key} />;
+                      if (part.type === "table") {
+                        if (typeof window === "undefined")
+                          return <div key={part.key} dangerouslySetInnerHTML={{ __html: part.content }} />;
+                        try {
+                          const parser = new DOMParser();
+                          const doc = parser.parseFromString(part.content, "text/html");
+                          const tableEl = doc.querySelector("table");
+                          if (!tableEl)
                             return (
                               <div
                                 key={part.key}
                                 dangerouslySetInnerHTML={{ __html: part.content }}
                               />
                             );
-                          }
+                          return <div key={part.key}>{convertTableToComponent(tableEl)}</div>;
+                        } catch {
+                          return (
+                            <div
+                              key={part.key}
+                              dangerouslySetInnerHTML={{ __html: part.content }}
+                            />
+                          );
                         }
-                        return (
-                          <div
-                            key={part.key}
-                            dangerouslySetInnerHTML={{ __html: part.content }}
-                          />
-                        );
-                      })}
+                      }
+                      return (
+                        <div
+                          key={part.key}
+                          dangerouslySetInnerHTML={{ __html: part.content }}
+                        />
+                      );
+                    })}
+                  </div>
+                </CardContent>
+              </Card>
+
+              {((categories && categories.length > 0) || (tags && tags.length > 0)) && (
+                <div className="p-6 bg-white rounded-2xl shadow-sm border border-slate-200/80 space-y-4">
+                  {categories && categories.length > 0 && (
+                    <div className="flex gap-2 flex-wrap items-center">
+                      <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider mr-2">Categories:</span>
+                      {categories.map((category) => (
+                        <Link key={`cat-${category}`} href={`/blog?category=${encodeURIComponent(category)}`}>
+                          <Badge
+                            variant="secondary"
+                            className="bg-purple-100 text-purple-700 hover:bg-purple-200 cursor-pointer"
+                          >
+                            {category}
+                          </Badge>
+                        </Link>
+                      ))}
                     </div>
-                  </CardContent>
-                </Card>
+                  )}
+
+                  {tags && tags.length > 0 && (
+                    <div className="flex gap-2 flex-wrap items-center">
+                      <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider mr-2">Tags:</span>
+                      {tags.map((tag) => (
+                        <Link key={`tag-${tag}`} href={`/blog?tag=${encodeURIComponent(tag)}`}>
+                          <Badge
+                            variant="outline"
+                            className="text-slate-600 hover:bg-slate-100 hover:text-slate-900 cursor-pointer border-slate-300"
+                          >
+                            # {tag}
+                          </Badge>
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+
+              <AuthorBio />
+              <BlogCTA />
+              <div className="lg:hidden">
+                <RecommendedPosts currentSlug={blog.slug} />
               </div>
-            </div>
-          </article>
+            </article>
 
-          {((categories && categories.length > 0) || (tags && tags.length > 0)) && (
-            <div className="my-8 p-6 bg-white rounded-2xl shadow-sm border border-slate-200/80 space-y-4">
-              {categories && categories.length > 0 && (
-                <div className="flex gap-2 flex-wrap items-center">
-                  <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider mr-2">Categories:</span>
-                  {categories.map((category) => (
-                    <Link key={`cat-${category}`} href={`/blog?category=${encodeURIComponent(category)}`}>
-                      <Badge
-                        variant="secondary"
-                        className="bg-purple-100 text-purple-700 hover:bg-purple-200 cursor-pointer"
-                      >
-                        {category}
-                      </Badge>
-                    </Link>
-                  ))}
-                </div>
-              )}
-              
-              {tags && tags.length > 0 && (
-                <div className="flex gap-2 flex-wrap items-center">
-                  <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider mr-2">Tags:</span>
-                  {tags.map((tag) => (
-                    <Link key={`tag-${tag}`} href={`/blog?tag=${encodeURIComponent(tag)}`}>
-                      <Badge
-                        variant="outline"
-                        className="text-slate-600 hover:bg-slate-100 hover:text-slate-900 cursor-pointer border-slate-300"
-                      >
-                        # {tag}
-                      </Badge>
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-          )}
+            <aside className="hidden self-start space-y-6 lg:sticky lg:top-24 lg:block">
+              <a
+                href="https://apply.ssim.ac.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Apply for SSIM PGDM programmes"
+                className="block overflow-hidden rounded-2xl bg-white shadow-lg transition-shadow hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-600 focus-visible:ring-offset-4"
+              >
+                <Image
+                  src="/blog/ssim-global-management-admissions-2027.jpeg"
+                  alt="SSIM PGDM admissions 2027–2029"
+                  width={832}
+                  height={1248}
+                  sizes="(min-width: 1280px) 320px, 280px"
+                  className="h-auto w-full"
+                />
+              </a>
 
-          <AuthorBio />
-          <BlogCTA />
-          <RecommendedPosts currentSlug={blog.slug} />
+              <RecommendedPosts currentSlug={blog.slug} variant="sidebar" />
+
+              <div>
+                <a
+                  href="https://apply.ssim.ac.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Apply for SSIM PGDM programmes"
+                  className="block overflow-hidden rounded-2xl bg-white shadow-lg transition-shadow hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-600 focus-visible:ring-offset-4"
+                >
+                  <Image
+                    src="/blog/ssim-global-management-admissions-2027.jpeg"
+                    alt="SSIM PGDM admissions 2027–2029"
+                    width={832}
+                    height={1248}
+                    sizes="(min-width: 1280px) 320px, 280px"
+                    className="h-auto w-full"
+                  />
+                </a>
+              </div>
+            </aside>
+          </div>
         </div>
       </div>
     </>
