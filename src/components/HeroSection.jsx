@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
 const heroSlides = [
@@ -25,36 +25,82 @@ const heroSlides = [
 const HeroSection = ({ className = "" }) => {
   const [activeSlide, setActiveSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const [mountedSlides, setMountedSlides] = useState(() => new Set([0]));
+  const [visibleCanvas, setVisibleCanvas] = useState(null);
+  const firstCanvasRef = useRef(null);
+  const secondCanvasRef = useRef(null);
+  const slideCacheRef = useRef(new Map());
 
-  const mountSlide = (slideIndex) => {
-    setMountedSlides((currentSlides) => {
-      if (currentSlides.has(slideIndex)) return currentSlides;
+  const loadSlide = useCallback((slideIndex) => {
+    if (slideIndex === 0) return Promise.resolve(null);
 
-      const nextSlides = new Set(currentSlides);
-      nextSlides.add(slideIndex);
-      return nextSlides;
+    const cachedSlide = slideCacheRef.current.get(slideIndex);
+    if (cachedSlide) return cachedSlide;
+
+    const sourceWidth = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
+    const availableWidths = [640, 750, 828, 1080, 1200, 1920];
+    const requestedWidth = availableWidths.find((width) => width >= sourceWidth) || 1920;
+    const optimizedSource = `/_next/image?url=${encodeURIComponent(
+      heroSlides[slideIndex].src
+    )}&w=${requestedWidth}&q=75`;
+
+    const slidePromise = new Promise((resolve, reject) => {
+      const image = new window.Image();
+      image.decoding = "async";
+      image.onload = () => resolve(image);
+      image.onerror = reject;
+      image.src = optimizedSource;
     });
-  };
 
-  const handleSlideReady = (slideIndex) => {
-    mountSlide((slideIndex + 1) % heroSlides.length);
-  };
+    slideCacheRef.current.set(slideIndex, slidePromise);
+    return slidePromise;
+  }, []);
 
-  const showSlide = (slideIndex) => {
-    mountSlide(slideIndex);
-    setActiveSlide(slideIndex);
-  };
+  const showSlide = useCallback(async (slideIndex) => {
+    if (slideIndex === 0) {
+      setActiveSlide(0);
+      setVisibleCanvas(null);
+      return;
+    }
+
+    try {
+      const image = await loadSlide(slideIndex);
+      const nextCanvasIndex = visibleCanvas === 0 ? 1 : 0;
+      const canvas = nextCanvasIndex === 0 ? firstCanvasRef.current : secondCanvasRef.current;
+      const context = canvas?.getContext("2d");
+
+      if (!canvas || !context || !image) return;
+
+      canvas.width = image.naturalWidth;
+      canvas.height = image.naturalHeight;
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = "high";
+      context.clearRect(0, 0, canvas.width, canvas.height);
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+
+      setActiveSlide(slideIndex);
+      setVisibleCanvas(nextCanvasIndex);
+    } catch {
+      // Keep the current slide visible if the next campaign image fails.
+    }
+  }, [loadSlide, visibleCanvas]);
 
   useEffect(() => {
     if (isPaused) return undefined;
 
-    const interval = window.setInterval(() => {
-      setActiveSlide((currentSlide) => (currentSlide + 1) % heroSlides.length);
+    const nextSlide = (activeSlide + 1) % heroSlides.length;
+    const preloadTimer = window.setTimeout(() => {
+      void loadSlide(nextSlide);
+    }, 1800);
+
+    const transitionTimer = window.setTimeout(() => {
+      void showSlide(nextSlide);
     }, 3000);
 
-    return () => window.clearInterval(interval);
-  }, [isPaused]);
+    return () => {
+      window.clearTimeout(preloadTimer);
+      window.clearTimeout(transitionTimer);
+    };
+  }, [activeSlide, isPaused, loadSlide, showSlide]);
 
   return (
     <section
@@ -67,28 +113,27 @@ const HeroSection = ({ className = "" }) => {
       onBlurCapture={() => setIsPaused(false)}
     >
       <div className="relative aspect-[1920/901] w-full">
-        {heroSlides.map((slide, index) => mountedSlides.has(index) && (
-          <div
-            key={slide.src}
-            className={`absolute inset-0 transition-opacity duration-700 motion-reduce:transition-none ${
-              index === activeSlide ? "z-10 opacity-100" : "pointer-events-none opacity-0"
+        <Image
+          src={heroSlides[0].src}
+          alt={activeSlide === 0 ? heroSlides[0].alt : ""}
+          fill
+          priority
+          sizes="100vw"
+          className="object-contain"
+          aria-hidden={activeSlide !== 0}
+        />
+
+        {[firstCanvasRef, secondCanvasRef].map((canvasRef, index) => (
+          <canvas
+            key={index}
+            ref={canvasRef}
+            role="img"
+            aria-label={visibleCanvas === index ? heroSlides[activeSlide].alt : undefined}
+            aria-hidden={visibleCanvas !== index}
+            className={`absolute inset-0 z-10 h-full w-full object-contain transition-opacity duration-700 motion-reduce:transition-none ${
+              visibleCanvas === index ? "opacity-100" : "pointer-events-none opacity-0"
             }`}
-            aria-hidden={index !== activeSlide}
-          >
-            <Image
-              src={slide.src}
-              alt={index === activeSlide ? slide.alt : ""}
-              fill
-              priority={index === 0}
-              unoptimized
-              loading={index === 0 ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : "low"}
-              sizes="100vw"
-              className="object-contain"
-              onLoad={() => handleSlideReady(index)}
-              onError={() => handleSlideReady(index)}
-            />
-          </div>
+          />
         ))}
       </div>
 

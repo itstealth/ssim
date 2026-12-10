@@ -22,45 +22,36 @@ export default function HomepagePopup() {
     }
 
     let isCancelled = false;
-    let delayElapsed = false;
-    let imageDecoded = false;
+    let announcementImage;
+    let handleImageReady;
 
-    const revealWhenReady = () => {
-      if (!isCancelled && delayElapsed && imageDecoded) {
-        setIsOpen(true);
-      }
-    };
-
-    const announcementImage = new window.Image();
-    const handleImageReady = async () => {
-      try {
-        await announcementImage.decode();
-      } catch {
-        // The load event is still a safe fallback when decode is unavailable.
-      }
-
-      imageDecoded = true;
-      revealWhenReady();
-    };
-
-    announcementImage.addEventListener("load", handleImageReady, { once: true });
-    announcementImage.addEventListener("error", handleImageReady, { once: true });
-    announcementImage.src = "/homepage-popup-admissions-2027-v2.webp";
-
-    if (announcementImage.complete) {
-      handleImageReady();
-    }
-
+    // Keep the campaign popup out of the initial paint/LCP window. It still
+    // appears automatically, but only after visitors have had time to see and
+    // interact with the homepage hero.
     const timer = window.setTimeout(() => {
-      delayElapsed = true;
-      revealWhenReady();
-    }, 800);
+      announcementImage = new window.Image();
+      handleImageReady = async () => {
+        try {
+          await announcementImage.decode();
+        } catch {
+          // The load event remains a safe fallback if decode is unavailable.
+        }
+
+        if (!isCancelled) setIsOpen(true);
+      };
+
+      announcementImage.addEventListener("load", handleImageReady, { once: true });
+      announcementImage.addEventListener("error", handleImageReady, { once: true });
+      announcementImage.src = "/homepage-popup-admissions-2027-v2.webp";
+
+      if (announcementImage.complete) handleImageReady();
+    }, 12000);
 
     return () => {
       isCancelled = true;
       window.clearTimeout(timer);
-      announcementImage.removeEventListener("load", handleImageReady);
-      announcementImage.removeEventListener("error", handleImageReady);
+      announcementImage?.removeEventListener("load", handleImageReady);
+      announcementImage?.removeEventListener("error", handleImageReady);
     };
   }, []);
 
@@ -100,7 +91,6 @@ export default function HomepagePopup() {
               height={1402}
               sizes="(max-width: 640px) 90vw, 544px"
               loading="eager"
-              unoptimized
               className="relative block h-auto w-full rounded-[1.15rem] sm:rounded-[1.45rem]"
             />
           </div>

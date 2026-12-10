@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { navItems } from './navItems'
 import { ChevronDown, ChevronRight, Phone } from 'lucide-react'
 import MobileNavTrigger from './MobileNavTrigger'
@@ -9,13 +10,13 @@ export default function Navbar() {
     <nav className="sticky top-0 z-10 bg-white shadow-[0_2px_20px_rgba(16,34,105,0.08)] px-3 md:px-5 2xl:px-10 flex items-center justify-between h-[76px]">
       {/* Logo */}
       <Link href="/" className="flex items-center gap-3 no-underline">
-        <img
+        <Image
           src="/logo-transparent.png"
           alt="SSIM Logo"
-          width="200"
-          height="40"
-          fetchPriority="high"
-          decoding="async"
+          width={400}
+          height={89}
+          sizes="(max-width: 1535px) 132px, 200px"
+          priority
           className="h-8 w-auto max-w-[132px] object-contain sm:h-10 sm:max-w-none lg:h-8 lg:max-w-[120px] xl:max-w-[132px] 2xl:h-10 2xl:max-w-none"
         />
       </Link>

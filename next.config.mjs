@@ -56,9 +56,6 @@ const nextConfig = {
   // are included in the JS bundle. Without this, the full lucide-react and
   // framer-motion libraries are shipped to every page.
   experimental: {
-    // Inline imported CSS in production to remove the global stylesheet request
-    // from the homepage's render-blocking path.
-    inlineCss: true,
     optimizePackageImports: [
       "lucide-react",
       "framer-motion",
