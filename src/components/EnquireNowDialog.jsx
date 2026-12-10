@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
-import { Dialog, DialogContent, DialogClose } from '@/components/ui/dialog'
+import { Dialog, DialogContent, DialogClose, DialogTitle, DialogDescription } from '@/components/ui/dialog'
 
 export default function EnquireNowDialog({ open, onOpenChange }) {
   useEffect(() => {
@@ -43,6 +43,8 @@ export default function EnquireNowDialog({ open, onOpenChange }) {
         className="sm:max-w-xs max-w-[95vw] p-0 border-none bg-transparent"
         onInteractOutside={(event) => event.preventDefault()}
       >
+        <DialogTitle className="sr-only">Enquire about SSIM admissions</DialogTitle>
+        <DialogDescription className="sr-only">Fill in the enquiry form and the SSIM admissions team will contact you.</DialogDescription>
         <div className="relative bg-white rounded-lg overflow-hidden shadow-2xl">
           <DialogClose
             className="absolute right-2 top-2 z-20 rounded-full opacity-80 ring-offset-background transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none bg-white/90 hover:bg-white p-1.5 shadow-md"

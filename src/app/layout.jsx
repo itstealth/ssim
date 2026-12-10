@@ -97,18 +97,19 @@ export default function RootLayout({ children }) {
           ></iframe>
         </noscript>
 
-        {/* Load GTM after the first interaction or after the page has settled.
-            Analytics and ad tags then stay off the initial main-thread path. */}
+        {/* Marketing tags are intentionally interaction-gated. Loading GTM on a
+            timer caused Google Ads, Meta Pixel, Hotjar and Clarity to execute
+            during the Core Web Vitals window even when a visitor had not
+            interacted with the page. */}
         <Script id="gtm-script" strategy="afterInteractive">
           {`
             (function(w,d){
               var loaded=false;
-              var fallback;
-              var events=['pointerdown','keydown','touchstart','scroll'];
+              var scheduled=false;
+              var events=['pointerdown','keydown','scroll'];
               function boot(){
                 if(loaded)return;
                 loaded=true;
-                w.clearTimeout(fallback);
                 events.forEach(function(name){w.removeEventListener(name,onInteraction)});
                 w.dataLayer=w.dataLayer||[];
                 w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
@@ -117,29 +118,29 @@ export default function RootLayout({ children }) {
                 script.async=true;
                 script.src='https://www.googletagmanager.com/gtm.js?id=GTM-5LJR499N';
                 first.parentNode.insertBefore(script,first);
+
+                w.npf_d='https://apply.ssim.ac.in';
+                w.npf_c='277';
+                w.npf_m='1';
+                var npf=d.createElement('script');
+                npf.async=true;
+                npf.src='https://track.nopaperforms.com/js/track.js';
+                d.head.appendChild(npf);
               }
-              var interactionScheduled=false;
               function onInteraction(){
-                if(loaded||interactionScheduled)return;
-                interactionScheduled=true;
-                w.setTimeout(boot,1000);
+                if(loaded||scheduled)return;
+                scheduled=true;
+                events.forEach(function(name){w.removeEventListener(name,onInteraction)});
+                var schedule=function(){w.setTimeout(boot,2500)};
+                if('requestIdleCallback' in w){w.requestIdleCallback(schedule,{timeout:5000})}
+                else{schedule()}
               }
               events.forEach(function(name){
                 w.addEventListener(name,onInteraction,{once:true,passive:true});
               });
-              fallback=w.setTimeout(boot,10000);
             })(window,document);
           `}
         </Script>
-
-        {/* NoPaperForms — lazyOnload fires only during browser idle time */}
-        <Script id="nopaperforms-config" strategy="lazyOnload">
-          {`var npf_d='https://apply.ssim.ac.in'; var npf_c='277'; var npf_m='1';`}
-        </Script>
-        <Script
-          src="https://track.nopaperforms.com/js/track.js"
-          strategy="lazyOnload"
-        />
 
         <HeadingStyleManager />
         <ConditionalLayout>{children}</ConditionalLayout>

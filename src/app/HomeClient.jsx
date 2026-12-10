@@ -33,23 +33,36 @@ function DeferredSection({ children, height }) {
 
   useEffect(() => {
     if (shouldLoad || !sectionRef.current) return;
-    if (!("IntersectionObserver" in window)) {
-      setShouldLoad(true);
-      return;
-    }
+    let observer;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setShouldLoad(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "200px 0px" }
-    );
+    // Let the server-rendered About section reach its final responsive height
+    // before measuring below-fold placeholders. Measuring immediately during
+    // hydration briefly placed Timeline near the viewport and downloaded the
+    // full Framer Motion bundle even though it ultimately sits ~2,500px down.
+    const timer = window.setTimeout(() => {
+      if (!sectionRef.current) return;
+      if (!("IntersectionObserver" in window)) {
+        setShouldLoad(true);
+        return;
+      }
 
-    observer.observe(sectionRef.current);
-    return () => observer.disconnect();
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setShouldLoad(true);
+            observer.disconnect();
+          }
+        },
+        { rootMargin: "200px 0px" }
+      );
+
+      observer.observe(sectionRef.current);
+    }, 1500);
+
+    return () => {
+      window.clearTimeout(timer);
+      observer?.disconnect();
+    };
   }, [shouldLoad]);
 
   return (

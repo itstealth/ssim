@@ -6,22 +6,27 @@ const TopBar = () => {
     {
       icon: <Instagram className="w-4 h-4" />,
       url: "https://www.instagram.com/ssim_b_school/?hl=en",
+      label: "SSIM on Instagram",
     },
     {
       icon: <Linkedin className="w-4 h-4" />,
       url: "https://www.linkedin.com/company/ssim-siva-sivani-institute-of-management/",
+      label: "SSIM on LinkedIn",
     },
     {
       icon: <Youtube className="w-4 h-4" />,
       url: "https://www.youtube.com/@sivasivaniinstituteofmanag3545",
+      label: "SSIM on YouTube",
     },
     {
       icon: <Facebook className="w-4 h-4" />,
       url: "https://www.facebook.com/SivaSivaniInstituteofManagementHyderabad/",
+      label: "SSIM on Facebook",
     },
     {
       icon: <Twitter className="w-4 h-4" />,
       url: "https://x.com/SSIMHyderabad",
+      label: "SSIM on X (Twitter)",
     },
   ];
 
@@ -41,6 +46,7 @@ const TopBar = () => {
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={item.label}
                 className="rounded-full p-2 transition-all duration-300 ease-in-out hover:rotate-12 hover:scale-110 text-white bg-white/10 hover:bg-white/15 border border-white/15"
               >
                 {item.icon}

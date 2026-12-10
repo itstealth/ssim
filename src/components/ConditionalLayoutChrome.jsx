@@ -3,15 +3,15 @@
 import dynamic from 'next/dynamic'
 import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
+// Tiny, always-visible button: render it with the page instead of loading it
+// as a separate chunk after hydration (its dialog is still lazy-loaded).
+import EnquireNowButton from '@/components/EnquireNowButton'
 
 const ConditionalBanner = dynamic(() => import('@/components/ConditionalBanner'))
 const DockButtons = dynamic(
   () => import('@/components/DockButtons').then((m) => ({ default: m.DockButtons })),
   { ssr: false }
 )
-const EnquireNowButton = dynamic(() => import('@/components/EnquireNowButton'), {
-  ssr: false,
-})
 const Footer = dynamic(() => import('@/sections/Footer/Footer'), { ssr: false })
 const SecondHomeFooter = dynamic(() => import('@/app/secondHome/components/Footer'), { ssr: false })
 

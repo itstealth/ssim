@@ -183,6 +183,7 @@ export default function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`SSIM on ${social.label}`}
                   >
                     <Button
                       size="icon"

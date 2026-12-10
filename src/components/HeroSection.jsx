@@ -25,6 +25,7 @@ const heroSlides = [
 const HeroSection = ({ className = "" }) => {
   const [activeSlide, setActiveSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [hasInteracted, setHasInteracted] = useState(false);
   const [visibleCanvas, setVisibleCanvas] = useState(null);
   const firstCanvasRef = useRef(null);
   const secondCanvasRef = useRef(null);
@@ -46,7 +47,12 @@ const HeroSection = ({ className = "" }) => {
     const slidePromise = new Promise((resolve, reject) => {
       const image = new window.Image();
       image.decoding = "async";
-      image.onload = () => resolve(image);
+      // Decode off the main thread before drawImage, so switching slides does
+      // not block the page with a synchronous image decode.
+      image.onload = () => {
+        const decoded = typeof image.decode === "function" ? image.decode() : Promise.resolve();
+        decoded.catch(() => {}).then(() => resolve(image));
+      };
       image.onerror = reject;
       image.src = optimizedSource;
     });
@@ -85,7 +91,21 @@ const HeroSection = ({ className = "" }) => {
   }, [loadSlide, visibleCanvas]);
 
   useEffect(() => {
-    if (isPaused) return undefined;
+    if (hasInteracted) return undefined;
+
+    const activateCarousel = () => setHasInteracted(true);
+    const events = ["pointerdown", "keydown", "scroll"];
+    events.forEach((eventName) => {
+      window.addEventListener(eventName, activateCarousel, { once: true, passive: true });
+    });
+
+    return () => {
+      events.forEach((eventName) => window.removeEventListener(eventName, activateCarousel));
+    };
+  }, [hasInteracted]);
+
+  useEffect(() => {
+    if (isPaused || !hasInteracted) return undefined;
 
     const nextSlide = (activeSlide + 1) % heroSlides.length;
     const preloadTimer = window.setTimeout(() => {
@@ -100,7 +120,7 @@ const HeroSection = ({ className = "" }) => {
       window.clearTimeout(preloadTimer);
       window.clearTimeout(transitionTimer);
     };
-  }, [activeSlide, isPaused, loadSlide, showSlide]);
+  }, [activeSlide, hasInteracted, isPaused, loadSlide, showSlide]);
 
   return (
     <section
@@ -142,13 +162,25 @@ const HeroSection = ({ className = "" }) => {
           <button
             key={slide.src}
             type="button"
-            onClick={() => showSlide(index)}
+            onClick={() => {
+              setHasInteracted(true);
+              void showSlide(index);
+            }}
             aria-label={`Show slide ${index + 1} of ${heroSlides.length}`}
             aria-current={index === activeSlide ? "true" : undefined}
-            className={`h-2.5 rounded-full border border-white transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f4bc0b] focus-visible:ring-offset-2 focus-visible:ring-offset-[#2c0649] sm:h-3 ${
-              index === activeSlide ? "w-7 bg-[#f4bc0b]" : "w-2.5 bg-white/75 hover:bg-white sm:w-3"
+            className={`group grid h-6 place-items-center rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f4bc0b] focus-visible:ring-offset-2 focus-visible:ring-offset-[#2c0649] ${
+              index === activeSlide ? "w-8" : "w-6"
             }`}
-          />
+          >
+            <span
+              aria-hidden="true"
+              className={`block h-2.5 rounded-full border border-white transition-all duration-300 sm:h-3 ${
+                index === activeSlide
+                  ? "w-7 bg-[#f4bc0b]"
+                  : "w-2.5 bg-white/75 group-hover:bg-white sm:w-3"
+              }`}
+            />
+          </button>
         ))}
       </div>
     </section>

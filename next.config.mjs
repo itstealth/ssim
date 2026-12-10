@@ -56,6 +56,9 @@ const nextConfig = {
   // are included in the JS bundle. Without this, the full lucide-react and
   // framer-motion libraries are shipped to every page.
   experimental: {
+    // The production host currently serves HTTP/1.1. Emit one ordered CSS
+    // bundle instead of multiple render-blocking stylesheet requests.
+    cssChunking: false,
     optimizePackageImports: [
       "lucide-react",
       "framer-motion",
