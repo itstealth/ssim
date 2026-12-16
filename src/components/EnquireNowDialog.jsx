@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
-import { Dialog, DialogContent, DialogClose, DialogTitle, DialogDescription } from '@/components/ui/dialog'
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog'
 
 export default function EnquireNowDialog({ open, onOpenChange }) {
   useEffect(() => {
@@ -40,34 +40,16 @@ export default function EnquireNowDialog({ open, onOpenChange }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent
-        className="sm:max-w-xs max-w-[95vw] p-0 border-none bg-transparent"
+        className="h-[630px] max-h-[85dvh] w-[94vw] max-w-[420px] overflow-hidden rounded-xl border-none bg-white p-0 shadow-2xl [&>button]:right-2 [&>button]:top-2 [&>button]:z-20 [&>button]:rounded-full [&>button]:bg-white/90 [&>button]:p-1.5 [&>button]:shadow-md"
         onInteractOutside={(event) => event.preventDefault()}
       >
         <DialogTitle className="sr-only">Enquire about SSIM admissions</DialogTitle>
         <DialogDescription className="sr-only">Fill in the enquiry form and the SSIM admissions team will contact you.</DialogDescription>
-        <div className="relative bg-white rounded-lg overflow-hidden shadow-2xl">
-          <DialogClose
-            className="absolute right-2 top-2 z-20 rounded-full opacity-80 ring-offset-background transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none bg-white/90 hover:bg-white p-1.5 shadow-md"
-            onClick={() => onOpenChange(false)}
-            aria-label="Close dialog"
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-5 w-5 text-gray-700"
-              viewBox="0 0 20 20"
-              fill="currentColor"
-            >
-              <path
-                fillRule="evenodd"
-                d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 011.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                clipRule="evenodd"
-              />
-            </svg>
-          </DialogClose>
-          <div className="p-3">
+        <div className="relative h-full overflow-hidden">
+          <div className="h-full p-4 sm:p-6">
             <div
-              className="npf_wgts"
-              data-height="480px"
+              className="npf_wgts h-full w-full [&_iframe]:!h-full [&_iframe]:!min-h-0 [&_iframe]:w-full"
+              data-height="100%"
               data-w="0fcfc9608e978750ed1ee48671490e22"
             />
           </div>
