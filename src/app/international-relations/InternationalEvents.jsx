@@ -18,9 +18,35 @@ const ir2 = "/international-relations/IR2.jpeg";
 const ir3 = "/international-relations/IR3.jpg";
 const ir4 = "/international-relations/IR4.jpeg";
 const ir5 = "/international-relations/IR5.jpeg";
+const tribhuvanMouSigning = "/international-relations/tribhuvan-mou-signing.webp";
+const tribhuvanMouSession = "/international-relations/tribhuvan-mou-signing-session.webp";
+const tribhuvanMouBanner = "/international-relations/tribhuvan-mou-ceremony-banner.webp";
+const tribhuvanVirtualMeeting1 = "/international-relations/tribhuvan-mou-virtual-meeting-1.webp";
+const tribhuvanVirtualMeeting2 = "/international-relations/tribhuvan-mou-virtual-meeting-2.webp";
+const tribhuvanUniversityLogo = "/international-relations/tribhuvan-university-school-of-management.webp";
 
 // Sample event data
 const events = [
+  {
+    id: 3,
+    title: "SSIM Signs MoU with Tribhuvan University, Nepal",
+    category: "MoU",
+    location: "Nepal",
+    fullDescription: `<p class="mb-4">
+Siva Sivani Institute of Management (SSIM) proudly signed a <strong>Memorandum of Understanding (MoU)</strong> with the <strong>School of Management, Tribhuvan University, Nepal</strong>, on 30 November 2026.
+</p>
+<p>
+This milestone strengthens SSIM's international academic engagement and reflects the institutions' shared commitment to meaningful collaboration in management education.
+</p>`,
+    images: [
+      tribhuvanMouSigning,
+      tribhuvanMouSession,
+      tribhuvanMouBanner,
+      tribhuvanVirtualMeeting1,
+      tribhuvanVirtualMeeting2,
+      tribhuvanUniversityLogo,
+    ],
+  },
   {
     id: 1,
     title: "Center for International Studies (CIS) at SSIM",
@@ -84,9 +110,9 @@ const EventCard = ({ event }) => {
                 <path d="M 0,0 L 0,24 L 24,24 C 10.75,24 0,13.25 0,0 Z" />
               </svg>
               <div className="flex items-center text-[14px] font-medium text-gray-700 bg-white">
-                <span className="tracking-wide">Event</span>
+                <span className="tracking-wide">{event.category || "Event"}</span>
                 <span className="mx-4 w-[1px] h-3.5 bg-gray-300" />
-                <span className="tracking-wide">SSIM</span>
+                <span className="tracking-wide">{event.location || "SSIM"}</span>
               </div>
             </div>
           </div>

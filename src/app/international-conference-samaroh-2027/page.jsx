@@ -173,10 +173,10 @@ const ConferenceBanner2027 = () => (
             className="h-14 w-auto object-contain sm:h-16"
           />
         </div>
-        <p className="mt-6 max-w-xl text-sm leading-6 text-white/65 sm:text-base">
-          Secunderabad, Hyderabad
+        <p className="mt-6 max-w-3xl text-sm leading-6 text-white/65 sm:text-base">
+          Secunderabad, SSIM Hyderabad
           <span className="mx-2 text-violet-300" aria-hidden="true">/</span>
-          In collaboration with the Association of Indian Management Schools (AIMS)
+          In collaboration with the School of Management, Tribhuvan University, Nepal and Association of Indian Management Schools (AIMS)
         </p>
 
         <p className="mt-10 text-xs font-bold uppercase tracking-[0.26em] text-violet-300">
@@ -209,14 +209,25 @@ const ConferenceBanner2027 = () => (
 
       <div className="relative mx-auto w-full max-w-[580px] motion-safe:animate-fade-up lg:ml-auto">
         <div className="absolute -inset-4 rounded-[2rem] border border-violet-200/20" aria-hidden="true" />
-        <div className="absolute -top-7 right-4 z-20 rounded-xl bg-white px-3 py-2 shadow-xl shadow-black/20 sm:right-8">
-          <Image
-            src="/conference/aims-logo.webp"
-            alt="Association of Indian Management Schools (AIMS)"
-            width={150}
-            height={67}
-            className="h-12 w-auto object-contain sm:h-14"
-          />
+        <div className="absolute -top-7 left-4 right-4 z-20 flex items-center justify-between gap-2 sm:left-8 sm:right-8">
+          <div className="rounded-xl bg-white px-2.5 py-2 shadow-xl shadow-black/20 sm:px-3">
+            <Image
+              src="/international-relations/tribhuvan-university-school-of-management.webp"
+              alt="School of Management, Tribhuvan University, Nepal"
+              width={190}
+              height={75}
+              className="h-10 w-auto object-contain sm:h-14"
+            />
+          </div>
+          <div className="rounded-xl bg-white px-2.5 py-2 shadow-xl shadow-black/20 sm:px-3">
+            <Image
+              src="/conference/aims-logo.webp"
+              alt="Association of Indian Management Schools (AIMS)"
+              width={150}
+              height={67}
+              className="h-10 w-auto object-contain sm:h-14"
+            />
+          </div>
         </div>
         <div className="relative min-h-[370px] overflow-hidden rounded-[1.5rem] border border-white/15 bg-[#35204a] shadow-2xl shadow-black/30 sm:min-h-[470px]">
           <Image
