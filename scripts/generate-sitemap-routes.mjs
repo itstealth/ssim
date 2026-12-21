@@ -4,7 +4,17 @@ import path from "path";
 const appDir = path.join(process.cwd(), "src", "app");
 const outFile = path.join(process.cwd(), "src", "lib", "generated-sitemap-routes.json");
 const pageFiles = ["page.js", "page.jsx", "page.ts", "page.tsx"];
-const excluded = new Set(["/api", "/admin", "/admin/blog/new", "/thank-you"]);
+const excluded = new Set([
+  "/api",
+  "/admin",
+  "/admin/blog/new",
+  "/thank-you",
+  // Not indexable: these redirect to "/" (middleware catch-all / redirect()).
+  "/about/policy",
+  "/secondHome",
+  // Duplicate homepage variant; canonical points to "/".
+  "/thirdHome",
+]);
 
 function isRouteGroup(segment) {
   return segment.startsWith("(") && segment.endsWith(")");
@@ -37,7 +47,9 @@ function walk(dirPath = appDir) {
       !segments.some(isRouteGroup) &&
       !segments.some(isDynamicSegment) &&
       segments[0] !== "api" &&
-      segments[0] !== "admin"
+      segments[0] !== "admin" &&
+      segments[0] !== "pdfs" &&
+      !/\.[a-z0-9]+$/i.test(route)
     ) {
       routes.push(route);
     }

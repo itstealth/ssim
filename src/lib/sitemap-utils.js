@@ -14,6 +14,11 @@ const EXCLUDED_STATIC_ROUTES = new Set([
   "/admin",
   "/admin/blog/new",
   "/thank-you",
+  // Not indexable: these redirect to "/" (middleware catch-all / redirect()).
+  "/about/policy",
+  "/secondHome",
+  // Duplicate homepage variant; canonical points to "/".
+  "/thirdHome",
 ]);
 
 const ROUTE_METADATA_OVERRIDES = {
@@ -112,6 +117,11 @@ function shouldExcludeRoute(routePath) {
   }
 
   if (segments[0] === "api" || segments[0] === "admin") {
+    return true;
+  }
+
+  // File paths (e.g. PDFs under /pdfs) are not HTML pages.
+  if (segments[0] === "pdfs" || /\.[a-z0-9]+$/i.test(normalized)) {
     return true;
   }
 
@@ -221,7 +231,7 @@ export function getStaticRoutes() {
       const routeUrl =
         typeof route === "string" ? route : route?.url || route?.path || "/";
       const normalized = normalizeRoutePath(routeUrl);
-      if (uniqueRoutes.has(normalized)) continue;
+      if (uniqueRoutes.has(normalized) || shouldExcludeRoute(normalized)) continue;
 
       uniqueRoutes.set(normalized, {
         url: normalized,
