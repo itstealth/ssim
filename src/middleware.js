@@ -11,6 +11,7 @@ const EXCLUDED_PATHS = [
   "/sitemap.xml",
   "/manifest.json",
   "/logo-transparent.png",
+  "/logo-christmas.png",
   "/logo-transparent-35-years.png",
   "/public",
   "/Employee_Hand_Book.pdf",
