@@ -163,6 +163,12 @@ const nextConfig = {
         destination: "/about/board-of-governors",
         permanent: true,
       },
+      {
+        // Old WordPress URL, still linked from Mandatory_Disclosures_2025_26.pdf.
+        source: "/internal-complaints-committee",
+        destination: "/internal-complaints",
+        permanent: true,
+      },
 
       // =====================================================================
       // LEADERSHIP MESSAGES
