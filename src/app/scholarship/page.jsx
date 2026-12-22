@@ -42,9 +42,9 @@ export default function Scholarships() {
               {/* <div className="p-3 bg-gradient-to-r from-purple-500 to-purple-600 rounded-full">
               <GraduationCap className="w-8 h-8 text-white" />
             </div> */}
-              <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-purple-600 bg-clip-text text-transparent">
+              <h2 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-purple-600 bg-clip-text text-transparent">
                 Academic Excellence Scholarships (Term Rank)
-              </h1>
+              </h2>
             </div>
             <p className="text-lg text-slate-600">
               Scholarship awards by term rank for Terms 1, 2, and 3.
@@ -148,9 +148,9 @@ export default function Scholarships() {
             className="mb-12"
           >
             <div className="flex items-center gap-3 mb-4">
-              <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-purple-600 bg-clip-text text-transparent">
+              <h2 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-purple-600 bg-clip-text text-transparent">
                 Academic Excellence Scholarship Summary
-              </h1>
+              </h2>
             </div>
             <Card className="border-none shadow-lg">
               <CardHeader className="bg-purple-600 text-yellow-400 rounded-t-lg">

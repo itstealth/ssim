@@ -120,7 +120,7 @@ const ExamSection = ({ examKey, examInfo }) => {
           <IconComponent className="w-6 h-6 text-white" />
         </div>
         <div>
-          <h3 className="text-xl font-bold text-slate-800">{examInfo.title}</h3>
+          <h2 className="text-xl font-bold text-slate-800">{examInfo.title}</h2>
           <p className="text-sm text-slate-600">{examInfo.subtitle}</p>
         </div>
       </div>

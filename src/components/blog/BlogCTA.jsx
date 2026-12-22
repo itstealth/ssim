@@ -4,17 +4,17 @@ const programmes = [
   {
     name: "PGDM — Triple Spec",
     sub: "Finance · Marketing · HR",
-    href: "/admissions/pgdm-triple-specialisation",
+    href: "/programs/pgdm-triple-specialisation",
   },
   {
     name: "PGDM — BIFS",
     sub: "Banking & Insurance",
-    href: "/admissions/pgdm-bifs",
+    href: "/programs/pgdm-bifs",
   },
   {
     name: "PGDM — BA",
     sub: "Business Analytics",
-    href: "/admissions/pgdm-ba",
+    href: "/programs/pgdm-ba",
   },
 ];
 

@@ -232,9 +232,9 @@ const KeyInformation = ({ info }) => {
 
   return (
     <div>
-      <h3 className="text-2xl font-semibold mb-4 text-red-600">
+      <h2 className="text-2xl font-semibold mb-4 text-red-600">
         Key Information
-      </h3>
+      </h2>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {Object.entries(info).map(([key, value]) => {
           const Icon = iconMap[key];
@@ -250,9 +250,9 @@ const KeyInformation = ({ info }) => {
                   <Icon className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div className="min-w-0">
-                  <h4 className="font-medium text-base text-gray-800 capitalize">
+                  <h3 className="font-medium text-base text-gray-800 capitalize">
                     {key}
-                  </h4>
+                  </h3>
                   <p className="text-lg font-semibold text-red-600 break-words">
                     {value}
                   </p>
@@ -269,9 +269,9 @@ const KeyInformation = ({ info }) => {
 const Specializations = ({ specializations }) => {
   return (
     <div>
-      <h3 className="text-2xl font-semibold mb-4 text-red-600">
+      <h2 className="text-2xl font-semibold mb-4 text-red-600">
         Specializations
-      </h3>
+      </h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {specializations?.map((spec, index) => (
           <Card
@@ -301,9 +301,9 @@ const Specializations = ({ specializations }) => {
 const ManagerialCompetency = ({ managerialCompetency }) => {
   return (
     <div>
-      <h3 className="text-2xl font-semibold mb-4 text-red-600">
+      <h2 className="text-2xl font-semibold mb-4 text-red-600">
         Managerial Competency Development Modules
-      </h3>
+      </h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {managerialCompetency.map((spec, index) => (
           <Card
@@ -357,9 +357,9 @@ const Differentiators = ({ differentiators, programId }) => {
 
   return (
     <div>
-      <h3 className="text-2xl font-semibold mb-4 text-red-600">
+      <h2 className="text-2xl font-semibold mb-4 text-red-600">
         Program Differentiators
-      </h3>
+      </h2>
       {Array.isArray(differentiators) && differentiators.length && (
         <>
           {/* Financial Support Panel - Only for FPM/EFPM */}
@@ -368,10 +368,10 @@ const Differentiators = ({ differentiators, programId }) => {
             programId === "fpm/efpm") && (
             <div className="mb-8">
               <div className="rounded-2xl border border-mainBlue bg-purple-50/40 shadow-md p-6 md:p-8">
-                <h4 className="text-xl md:text-2xl text-brandPurple font-extrabold flex items-center gap-2 mb-3">
+                <h3 className="text-xl md:text-2xl text-brandPurple font-extrabold flex items-center gap-2 mb-3">
                   <Briefcase className="w-7 h-7 text-brandPurple mr-1" /> Financial
                   Support (Full-time Researchers & Freshers)
-                </h4>
+                </h3>
                 <ul className="list-inside list-disc text-base space-y-2 mb-4 pl-2 md:pl-5">
                   <li>
                     <span className="font-medium">Limited scholarships</span>{" "}
@@ -494,9 +494,9 @@ const ProgramContentSection = ({ section }) => {
   return (
     <div className="space-y-8">
       <div>
-        <h3 className="text-2xl font-semibold mb-4 text-red-600">
+        <h2 className="text-2xl font-semibold mb-4 text-red-600">
           {section.title}
-        </h3>
+        </h2>
         {section.description && (
           <p className="text-gray-700 leading-relaxed">
             {section.description}
@@ -590,9 +590,9 @@ const PEOSection = ({ peo }) => {
     <div className="space-y-10">
       {peo.peoStatements && peo.peoStatements.length > 0 && (
         <div>
-          <h3 className="text-2xl font-semibold mb-2 text-red-600">
+          <h2 className="text-2xl font-semibold mb-2 text-red-600">
             Program Educational Objective (PEO)
-          </h3>
+          </h2>
           <p className="text-gray-700 mb-4">
             SSIM PEOs Statements ({peo.peoStatements.length})
           </p>
@@ -625,9 +625,9 @@ const PEOSection = ({ peo }) => {
 
       {peo.programOutcomes && peo.programOutcomes.length > 0 && (
         <div>
-          <h3 className="text-2xl font-semibold mb-4 text-red-600">
+          <h2 className="text-2xl font-semibold mb-4 text-red-600">
             Program Outcomes (POs)
-          </h3>
+          </h2>
           <div className="overflow-x-auto rounded-lg border">
             <Table>
               <TableHeader>
@@ -653,9 +653,9 @@ const PEOSection = ({ peo }) => {
 
       {peo.programSpecificOutcomes && peo.programSpecificOutcomes.length > 0 && (
         <div>
-          <h3 className="text-2xl font-semibold mb-2 text-red-600">
+          <h2 className="text-2xl font-semibold mb-2 text-red-600">
             Program Specific Outcomes (PSOs)
-          </h3>
+          </h2>
           <p className="text-gray-700 mb-4">
             On successful completion of the program, graduates will:
           </p>
@@ -695,9 +695,9 @@ const Curriculum = ({ curriculum }) => {
     <>
       {curriculum && (
         <div>
-          <h3 className="text-2xl font-semibold mb-4 text-red-600">
+          <h2 className="text-2xl font-semibold mb-4 text-red-600">
             Program Structure
-          </h3>
+          </h2>
 
           {/* Renders the tab-based detailed curriculum view if data for it exists */}
           {detailedCurriculumData && (
@@ -831,9 +831,9 @@ const EligibilityAdmission = ({ eligibility, admission }) => {
   return (
     <div className="space-y-8">
       <div>
-        <h3 className="text-2xl font-semibold mb-4 text-red-600">
+        <h2 className="text-2xl font-semibold mb-4 text-red-600">
           Eligibility Criteria
-        </h3>
+        </h2>
         <Card>
           <CardContent className="p-6">
             <ul className="space-y-2">
@@ -848,9 +848,9 @@ const EligibilityAdmission = ({ eligibility, admission }) => {
         </Card>
       </div>
       <div>
-        <h3 className="text-2xl font-semibold mb-4 text-red-600">
+        <h2 className="text-2xl font-semibold mb-4 text-red-600">
           Admission Procedure
-        </h3>
+        </h2>
         <Card>
           <CardContent className="p-6">
             <ol className="space-y-4">
@@ -880,9 +880,9 @@ const ProgramFAQ = ({ faqs }) => {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-2xl font-semibold mb-6 text-red-600">
+      <h2 className="text-2xl font-semibold mb-6 text-red-600">
         Frequently Asked Questions
-      </h3>
+      </h2>
       <div className="space-y-3">
         {faqs.map((faq, index) => (
           <div
@@ -1017,9 +1017,9 @@ const ProgramSection = ({ programId, activeSection }) => {
           <div className="space-y-8">
             {program.about && (
               <div className="prose prose-lg max-w-none">
-                <h3 className="text-2xl font-semibold mb-4 text-red-600">
+                <h2 className="text-2xl font-semibold mb-4 text-red-600">
                   About the Program
-                </h3>
+                </h2>
                 <div
                   className="text-gray-700 leading-relaxed space-y-4"
                   dangerouslySetInnerHTML={{
@@ -1031,14 +1031,14 @@ const ProgramSection = ({ programId, activeSection }) => {
             <KeyInformation info={program.keyInfo} />
             {program.partners && program.partners.length > 0 && (
               <div>
-                <h3 className="text-2xl font-semibold mb-6 text-red-600">
+                <h2 className="text-2xl font-semibold mb-6 text-red-600">
                   Industry Collaborations
-                </h3>
+                </h2>
                 <div className="flex flex-wrap items-center gap-8">
                   {program.partners.map((partner, index) => (
                     <div key={index} className="flex flex-col items-center gap-3">
                       {partner.label && (
-                        <h4 className="text-lg font-semibold text-gray-700 text-center">{partner.label}</h4>
+                        <h3 className="text-lg font-semibold text-gray-700 text-center">{partner.label}</h3>
                       )}
                       <div
                         className="flex items-center justify-center bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 p-2"
@@ -1396,9 +1396,9 @@ const ProgramsOverview = ({ params }) => {
                   transition={{ duration: 0.3, ease: "easeInOut" }}
                   className="space-y-3"
                 >
-                  <h2 className="text-xl font-semibold text-navy px-2">
+                  <p className="text-xl font-semibold text-navy px-2">
                     FPM/EFPM
-                  </h2>
+                  </p>
                   <TabsList className="w-full flex flex-wrap text-navy bg-gradient-to-r from-purple-200 via-purple-50 to-purple-200 justify-center gap-2 p-1 h-auto">
                     {fpmEfpmPrograms.map((program) => (
                       <TabsTrigger
