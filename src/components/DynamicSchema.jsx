@@ -10,7 +10,7 @@ const routeConfig = {
     title: "Vision & Mission",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Vision & Mission", href: "/about/vision-mission", isActive: true },
     ],
   },
@@ -18,7 +18,7 @@ const routeConfig = {
     title: "Leadership",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Leadership", href: "/about/leadership", isActive: true },
     ],
   },
@@ -26,7 +26,7 @@ const routeConfig = {
     title: "Leadership",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       {
         label: "Leadership",
         href: "/about/message-from-leaders",
@@ -38,7 +38,7 @@ const routeConfig = {
     title: "Board of Governors",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Board of Governors", href: "/about/board-of-governors", isActive: true },
     ],
   },
@@ -46,7 +46,7 @@ const routeConfig = {
     title: "Board of Studies",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Board of Studies", href: "/about/board-of-studies", isActive: true },
     ],
   },
@@ -54,7 +54,7 @@ const routeConfig = {
     title: "Academic Advisory Board",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Academic Advisory Board", href: "/about/academic-advisory-board", isActive: true },
     ],
   },
@@ -62,7 +62,7 @@ const routeConfig = {
     title: "Accreditations & Rankings",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about/vision-mission" },
       { label: "Accreditations & Rankings", href: "/about/accreditations-rankings", isActive: true },
     ],
   },
@@ -118,7 +118,7 @@ const routeConfig = {
     title: "Faculty Areas",
     breadcrumbs: [
       { label: "Home", href: "/" },
-      { label: "Faculty", href: "/faculty" },
+      { label: "Faculty", href: "/faculty/areas" },
       { label: "Faculty Areas", href: "/faculty/areas", isActive: true },
     ],
   },

@@ -467,10 +467,13 @@ export function middleware(request) {
   // 1.5. Redirect trailing slashes for regular Next.js pages.
   // Because skipTrailingSlashRedirect: true disables Next.js's automatic 308 for
   // all paths, we must handle it manually here so canonical URLs stay clean.
+  // Use a plain URL, not request.nextUrl.clone(): with skipTrailingSlashRedirect
+  // a cloned NextURL re-appends the trailing slash when serialized, which
+  // turned every "/path/" into a 308 loop back to itself.
   if (pathname.length > 1 && pathname.endsWith("/")) {
-    const url = request.nextUrl.clone();
-    url.pathname = pathname.slice(0, -1);
-    return NextResponse.redirect(url, 308);
+    const stripped = pathname.replace(/\/+$/, "") || "/";
+    const target = new URL(stripped + search, request.nextUrl.origin);
+    return NextResponse.redirect(target.toString(), 308);
   }
 
   // 2. Skip known valid Next.js routes — never redirect these

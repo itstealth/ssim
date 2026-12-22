@@ -18,7 +18,6 @@ Crawl-delay: 1
 # Disallow admin and API routes
 Disallow: /admin/
 Disallow: /api/
-Disallow: /_next/
 Disallow: /debug-logs/
 Disallow: /logs/
 

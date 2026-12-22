@@ -88,7 +88,7 @@ export const navlinks = [
     dropdown: [
       {
         name: "Faculty",
-        path: "/faculty",
+        path: "/faculty/areas",
       },
       {
         name: "Research",

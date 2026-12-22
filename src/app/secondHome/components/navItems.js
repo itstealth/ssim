@@ -52,9 +52,9 @@ export const navItems = [
   },
   {
     name: 'Faculty & Research',
-    path: '/faculty',
+    path: '/faculty/areas',
     dropdown: [
-      { name: 'Faculty', path: '/faculty' },
+      { name: 'Faculty', path: '/faculty/areas' },
       { name: 'Research & Publications', path: '/research-publications' },
       { name: 'International Conference - Samaroh-2027', path: '/international-conference-samaroh-2027' },
     ],

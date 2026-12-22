@@ -372,7 +372,7 @@ export default function VirtualTourPage() {
             <li>
               <div className="flex items-center">
                 <span className="mx-2">/</span>
-                <a href="/about" className="hover:text-primary transition-colors">About</a>
+                <a href="/about/vision-mission" className="hover:text-primary transition-colors">About</a>
               </div>
             </li>
             <li aria-current="page">

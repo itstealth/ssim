@@ -520,7 +520,7 @@ export default function FacultyDetail({ params }) {
       {/* Top Navigation */}
       <div className="max-w-6xl mx-auto px-6 lg:px-8 pt-8">
         <Link
-          href="/faculty"
+          href="/faculty/areas"
           className="group inline-flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-purple-600 transition-colors"
         >
           <span className="p-1 rounded-full bg-gray-50 group-hover:bg-purple-50 transition-colors">
