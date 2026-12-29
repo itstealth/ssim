@@ -32,10 +32,10 @@ const nextConfig = {
       { protocol: "https", hostname: "ssimblogstorage.blob.core.windows.net", pathname: "/**" },
     ],
     minimumCacheTTL: 31536000,
-    // AVIF first: ~50% smaller than WebP on mobile. Next.js serves the first
-    // format in this array that the browser supports, so AVIF-capable browsers
-    // (Chrome, Firefox, Safari 16+) get significantly smaller hero images.
-    formats: ["image/avif", "image/webp"],
+    // WebP only. AVIF encoding is several times more CPU-heavy, and on the Azure
+    // host the first request for each image size took 5 s to 2 min (Cloudflare
+    // 524), which left images blank for first-time visitors.
+    formats: ["image/webp"],
   },
 
   async headers() {

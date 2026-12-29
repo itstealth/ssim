@@ -16,6 +16,7 @@
  * restriction). That is why those sections live in HomeClient.jsx.
  */
 import dynamic from "next/dynamic";
+import { preload } from "react-dom";
 import HeroSection from "@/components/HeroSection";
 import HomeClient from "./HomeClient";
 
@@ -33,6 +34,15 @@ const About = dynamic(() => import("./secondHome/components/About"), {
 });
 
 export default function SecondHome() {
+  // Start downloading the first hero slide from the <head>, before any JS.
+  preload("/home-banners/opt/slide-1-1920.webp", {
+    as: "image",
+    fetchPriority: "high",
+    imageSrcSet:
+      "/home-banners/opt/slide-1-640.webp 640w, /home-banners/opt/slide-1-1080.webp 1080w, /home-banners/opt/slide-1-1920.webp 1920w",
+    imageSizes: "100vw",
+  });
+
   return (
     <>
       {/* LCP element — rendered directly, no dynamic wrapper, no SSR delay */}

@@ -1,6 +1,6 @@
 "use client";
 
-const logo = "/logo-christmas.png";
+const logo = "/logo-christmas-320.webp";
 import {
   Facebook,
   Instagram,

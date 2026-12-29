@@ -1,23 +1,29 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Image from "next/image";
+
+// Hero slides are served as pre-sized static WebP files (public/home-banners/opt)
+// instead of through /_next/image. The on-demand optimizer is slow on the Azure
+// host for first-time visitors, which left the hero blank for a long time.
+const SLIDE_WIDTHS = [640, 1080, 1920];
+const slideSrc = (n, w) => `/home-banners/opt/slide-${n}-${w}.webp`;
+const slideSrcSet = (n) => SLIDE_WIDTHS.map((w) => `${slideSrc(n, w)} ${w}w`).join(", ");
 
 const heroSlides = [
   {
-    src: "/home-banners/slider-1-lossless.webp?v=2",
+    n: 1,
     alt: "Welcome Prof. YLR Moorthi, Mentor, to the SSIM family",
   },
   {
-    src: "/home-banners/slider-2-lossless.webp",
+    n: 2,
     alt: "SSIM CAT merit scholarship of up to four lakh rupees for candidates scoring 80 percentile or above",
   },
   {
-    src: "/home-banners/slider-3-lossless.webp",
+    n: 3,
     alt: "Every SSIM student receives an Apple MacBook as a learning tool; admissions open for 2027",
   },
   {
-    src: "/home-banners/slider-4-placement-trinamix.webp",
+    n: 4,
     alt: "Placed before placement season starts: M Satish Kumar, PGDM-BA 2025-27 batch, placed at Trinamix as Associate Business Analyst with the highest package of 16 lakh",
   },
 ];
@@ -38,11 +44,8 @@ const HeroSection = ({ className = "" }) => {
     if (cachedSlide) return cachedSlide;
 
     const sourceWidth = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
-    const availableWidths = [640, 750, 828, 1080, 1200, 1920];
-    const requestedWidth = availableWidths.find((width) => width >= sourceWidth) || 1920;
-    const optimizedSource = `/_next/image?url=${encodeURIComponent(
-      heroSlides[slideIndex].src
-    )}&w=${requestedWidth}&q=75`;
+    const requestedWidth = SLIDE_WIDTHS.find((width) => width >= sourceWidth) || 1920;
+    const optimizedSource = slideSrc(heroSlides[slideIndex].n, requestedWidth);
 
     const slidePromise = new Promise((resolve, reject) => {
       const image = new window.Image();
@@ -133,13 +136,17 @@ const HeroSection = ({ className = "" }) => {
       onBlurCapture={() => setIsPaused(false)}
     >
       <div className="relative aspect-[1920/901] w-full">
-        <Image
-          src={heroSlides[0].src}
-          alt={activeSlide === 0 ? heroSlides[0].alt : ""}
-          fill
-          priority
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={slideSrc(1, 1920)}
+          srcSet={slideSrcSet(1)}
           sizes="100vw"
-          className="object-contain"
+          width={1920}
+          height={901}
+          alt={activeSlide === 0 ? heroSlides[0].alt : ""}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-contain"
           aria-hidden={activeSlide !== 0}
         />
 
@@ -160,7 +167,7 @@ const HeroSection = ({ className = "" }) => {
       <div className="absolute bottom-2 left-1/2 z-20 flex -translate-x-1/2 gap-2 rounded-full bg-black/35 px-3 py-2 backdrop-blur-sm sm:bottom-4">
         {heroSlides.map((slide, index) => (
           <button
-            key={slide.src}
+            key={slide.n}
             type="button"
             onClick={() => {
               setHasInteracted(true);

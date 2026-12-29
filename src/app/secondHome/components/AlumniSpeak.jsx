@@ -8,22 +8,22 @@ import { secondHomeTheme } from "../theme";
 const testimonials = [
   {
     name: "Mounika Reddy Dyapa",
-    thumbnail: "/alumni-speak/mounika-reddy-dyapa.png",
+    thumbnail: "/alumni-speak/mounika-reddy-dyapa.webp",
     videoUrl: "https://youtu.be/wyKqgW4CoYY?si=IE6vzQChyuX6EuAt",
   },
   {
     name: "Vikranth Jetty",
-    thumbnail: "/alumni-speak/vikranth-jetty.png",
+    thumbnail: "/alumni-speak/vikranth-jetty.webp",
     videoUrl: "https://youtu.be/ehbVpbtMD3I?si=NQNXqIdFZXVAlkfU",
   },
   {
     name: "Anchal Srivastava",
-    thumbnail: "/alumni-speak/anchal-srivastava.png",
+    thumbnail: "/alumni-speak/anchal-srivastava.webp",
     videoUrl: "https://youtu.be/CfAbVnMSqRg?si=nEUpqe5RWx4pK83E",
   },
   {
     name: "Shaik Rafiya Tanveer",
-    thumbnail: "/alumni-speak/shaik-rafiya-tanveer.png",
+    thumbnail: "/alumni-speak/shaik-rafiya-tanveer.webp",
     videoUrl: "https://youtu.be/yhOSwC7rloM?si=BdEG3oJAgfnS6q5z",
   },
 ];

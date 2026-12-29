@@ -1,6 +1,6 @@
 "use client";
 
-const logo = "/logo-christmas.png";
+const logo = "/logo-christmas-320.webp";
 import Image from "next/image";
 import {
   Facebook,
@@ -138,8 +138,9 @@ export default function Footer() {
                   <Image
                     src={logo || "/placeholder.svg"}
                     alt="SSIM Logo"
-                    width={676}
-                    height={296}
+                    width={320}
+                    height={140}
+                    unoptimized
                     className="relative z-10 h-20 sm:h-24 w-auto drop-shadow-[0_3px_6px_rgba(255,255,255,0.22)]"
                     style={{ width: 'auto' }}
                   />
