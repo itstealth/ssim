@@ -11,13 +11,13 @@ export default function Navbar() {
       {/* Logo */}
       <Link href="/" className="flex items-center gap-3 no-underline">
         <Image
-          src="/logo-christmas-320.webp"
+          src="/logo-transparent.png"
           alt="SSIM Logo"
-          width={320}
-          height={140}
+          width={400}
+          height={89}
           unoptimized
           priority
-          className="h-12 w-auto object-contain sm:h-14 lg:h-12 xl:h-14 2xl:h-16"
+          className="h-8 w-auto max-w-[132px] object-contain sm:h-10 sm:max-w-none lg:h-8 lg:max-w-[120px] xl:max-w-[132px] 2xl:h-10 2xl:max-w-none"
         />
       </Link>
 

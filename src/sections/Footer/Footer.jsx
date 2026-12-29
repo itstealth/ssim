@@ -1,6 +1,6 @@
 "use client";
 
-const logo = "/logo-christmas-320.webp";
+const logo = "/logo-transparent.png";
 import {
   Facebook,
   Instagram,
@@ -126,7 +126,7 @@ export default function Footer() {
                 <img
                   src={logo || "/placeholder.svg"}
                   alt="SSIM Logo"
-                  className="h-[88px] cursor-pointer w-auto transition-transform group-hover:scale-105"
+                  className="h-[56px] cursor-pointer w-auto transition-transform group-hover:scale-105"
                   loading="lazy"
                   decoding="async"
                 />
