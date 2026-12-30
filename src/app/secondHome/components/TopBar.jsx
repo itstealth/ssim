@@ -76,7 +76,7 @@ const TopBar = () => {
           </div>
 
           <div className={`flex flex-wrap items-center gap-6 ${isPurpleHome ? 'text-white' : 'text-purple-700'}`}>
-            <a href="https://apply.ssim.ac.in" target="_blank" rel="noopener noreferrer">
+            <a href="https://apply.ssim.ac.in/?utm_source=stealthdigital&utm_medium=website&utm_campaign=pgdm_2027" target="_blank" rel="noopener noreferrer">
               <Button className={isPurpleHome ? 'text-xs text-white bg-white/10 hover:bg-white/15 border border-white/15' : 'text-xs text-purple-700 bg-white hover:bg-purple-50 border border-purple-200'}>
                 Apply for PGDM
               </Button>

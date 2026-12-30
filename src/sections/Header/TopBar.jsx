@@ -73,7 +73,7 @@ const TopBar = () => {
         >
 
           <a
-            href="https://apply.ssim.ac.in"
+            href="https://apply.ssim.ac.in/?utm_source=stealthdigital&utm_medium=website&utm_campaign=pgdm_2027"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-md px-4 py-2 font-medium transition-colors text-xs text-white bg-white/10 hover:bg-white/15 border border-white/15"
