@@ -90,6 +90,11 @@ export const RESEARCH_TABS = [
       title: "Sugyaan",
       subtitle: "Management Journal of Siva Sivani Institute of Management",
       issn: "0975-4032",
+      currentIssue: {
+        label: "January - June 2026, Issue 1",
+        href: "/pdfs/sugyaan/Sugyaan-Jan-June-2026.pdf",
+        size: "5.4 MB",
+      },
     },
   },
 ];

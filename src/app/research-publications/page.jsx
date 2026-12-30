@@ -152,6 +152,7 @@ export default function ResearchPage() {
         <p className="mt-5 max-w-[760px] text-[15px] leading-7 text-slate-600">{tab.blurb}</p>
 
         {tab.external ? (
+          <>
           <div className="mt-6 flex flex-col gap-4 rounded-[22px] border border-purple-100 bg-purple-50/40 p-8 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <h2 className="text-[22px] font-bold text-slate-900">{tab.external.title}</h2>
@@ -169,6 +170,23 @@ export default function ResearchPage() {
               Visit Sugyaan &rarr;
             </a>
           </div>
+          {tab.external.currentIssue && (
+            <div className="mt-4 flex flex-col gap-4 rounded-[22px] border border-purple-100 bg-white p-8 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <h3 className="text-[19px] font-bold text-slate-900">Current issue</h3>
+                <p className="mt-1 text-[15px] text-slate-600">{tab.external.currentIssue.label}</p>
+              </div>
+              <a
+                href={tab.external.currentIssue.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 items-center justify-center rounded-full border border-purple-700 px-7 py-3 text-[14px] font-semibold text-purple-800 transition-colors hover:bg-purple-50"
+              >
+                Read the issue (PDF, {tab.external.currentIssue.size})
+              </a>
+            </div>
+          )}
+          </>
         ) : (
           <>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
