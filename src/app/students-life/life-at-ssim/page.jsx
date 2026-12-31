@@ -18,6 +18,90 @@ const cn = (...classes) => classes.filter(Boolean).join(" ");
 // Categories array
 const categories = [
   {
+    id: "68",
+    label: "Sneha 2026 – Alumni Meet",
+    icon: <Image />,
+    heading: "Sneha – 2026 (Alumni Meet)",
+    description: "SSIM hosted Sneha 2026, its annual Alumni Meet, bringing alumni back to campus to reconnect with faculty, friends, and the current students. The evening featured the felicitation of alumni, cultural performances, and memorable moments that celebrated the lasting bond between SSIM and its alumni community.",
+  },
+  {
+    id: "69",
+    label: "Bangalore Chapter Alumni Meet",
+    icon: <Image />,
+    heading: "Bangalore Chapter Alumni Meet",
+    description: "SSIM organised a Bangalore Chapter Alumni Meet, bringing together alumni working in Bengaluru to reconnect, share their professional journeys, and strengthen their bond with the institute.",
+  },
+  {
+    id: "70",
+    label: "Design Thinking Activity",
+    icon: <Image />,
+    heading: "Design Thinking Activity",
+    description: "Think Creatively. Solve Innovatively. Create Impactfully.\n\nDesign Thinking at SSIM helps students think creatively, work together, solve real-world problems, and develop innovative ideas for the future.",
+  },
+  {
+    id: "71",
+    label: "Sustainable Business Ideas Presentations",
+    icon: <Image />,
+    heading: "Sustainable Business Ideas Presentations",
+    description: "First-Year Students of PGDM Batch 2026–28 presented their innovative Sustainable Business Ideas as part of an Induction Program.",
+  },
+  {
+    id: "72",
+    label: "Lessons from Management Games",
+    icon: <Image />,
+    heading: "Lessons from Management Games",
+    description: "Management Game for the PGDM Batch 2026–28.",
+  },
+  {
+    id: "73",
+    label: "Visit to IKEA",
+    icon: <Image />,
+    heading: "Visit to IKEA",
+    description: "An industrial visit to IKEA was organised for Retail and Visual Merchandising students to gain practical exposure to store operations, visual merchandising, product displays, and customer experience.",
+  },
+  {
+    id: "74",
+    label: "Banking Orientation Programme at IDBI ICBF",
+    icon: <Image />,
+    heading: "Two-Day Banking Orientation Programme at IDBI Centre for Excellence in Banking and Finance (ICBF)",
+    description: "A two-day training programme on banking operations and Finacle banking software was conducted for the 2026–28 PGDM-BIFS batch at the IDBI Bank Training Centre, Centre of Excellence in Banking and Finance.",
+  },
+  {
+    id: "75",
+    label: "Campus to Corporate – Ms. Lakshmi Aparna Pendyala",
+    icon: <Image />,
+    heading: "Campus to Corporate session by Ms. Lakshmi Aparna Pendyala, HR Expert",
+    description: "A Campus-to-Corporate session was organised for the 2026–28 batch by Ms. Lakshmi Aparna Pendyala, HR Expert.",
+  },
+  {
+    id: "76",
+    label: "Guest Talk by Mr. Srinivas Koppolu",
+    icon: <Image />,
+    heading: "Guest Talk by Mr. Srinivas Koppolu, Founder and Strategic Advisor, Northward Global Ltd.",
+    description: "A Guest Talk was organised by Mr. Srinivas Koppolu, Founder and Strategic Advisor at Northward Global Ltd., to provide students with insights into the corporate world.",
+  },
+  {
+    id: "77",
+    label: "MoU Signing Ceremony with FINX",
+    icon: <Image />,
+    heading: "MoU Signing Ceremony with FINX",
+    description: "SSIM hosted an MoU signing ceremony with FINX, marking a step towards strengthening industry–academia collaboration.",
+  },
+  {
+    id: "78",
+    label: "Workshop on Corporate Valuation",
+    icon: <Image />,
+    heading: "Workshop on Corporate Valuation",
+    description: "SSIM organised a workshop on \"Advanced Valuation Through Case Studies\" for the Finance Major students of PGDM Batch 2025–27, led by Dr. N.K. Kishore, CFO, BEKEM Infra Projects Pvt. Ltd.",
+  },
+  {
+    id: "79",
+    label: "Students Club Activities",
+    icon: <Image />,
+    heading: "Students Club Activities",
+    description: "Student Club Activities were organised across Finance, HR, and Marketing to enhance students' practical knowledge, encourage teamwork, and develop industry-related skills through interactive activities and learning experiences.",
+  },
+  {
     id: "64",
     label: "31st Snatak (Convocation)",
     icon: <Image />,
@@ -471,18 +555,18 @@ const lifeAtSsimTabs = [
     id: "events",
     label: "Events & Celebrations",
     categoryIds: new Set([
-      "64", "63", "62", "60", "58", "48", "40", "31", "30",
+      "68", "69", "64", "63", "62", "60", "58", "48", "40", "31", "30",
     ]),
   },
   {
     id: "induction",
     label: "Induction Programmes & Classroom Activities",
-    categoryIds: new Set(["57", "55"]),
+    categoryIds: new Set(["70", "71", "72", "57", "55"]),
   },
   {
     id: "talks",
     label: "Guest Lectures / Industry Interaction / Industry Collaborations",
-    categoryIds: new Set(["67", "59", "28", "29"]),
+    categoryIds: new Set(["74", "75", "76", "77", "78", "67", "59", "28", "29"]),
   },
   {
     id: "alumni",
@@ -493,7 +577,7 @@ const lifeAtSsimTabs = [
     id: "clubs",
     label: "Student Club Activities",
     categoryIds: new Set([
-      "66", "65", "7", "5", "33", "27", "35", "11", "50", "46", "45", "43",
+      "79", "66", "65", "7", "5", "33", "27", "35", "11", "50", "46", "45", "43",
       "41", "38", "39", "12",
     ]),
   },
@@ -507,11 +591,95 @@ const lifeAtSsimTabs = [
   {
     id: "industrial-visits",
     label: "Industrial Visit",
-    categoryIds: new Set(["52", "32"]),
+    categoryIds: new Set(["73", "52", "32"]),
   },
 ];
 
 // Image arrays for current Life at SSIM stories
+const sneha2026Images = Array.from({ length: 8 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/sneha-2026/${i + 1}.webp`,
+  category: "68",
+  alt: `Sneha – 2026 (Alumni Meet) image ${i + 1}`,
+}));
+
+const bangaloreAlumniMeetImages = Array.from({ length: 6 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/bangalore-alumni-meet/${i + 1}.webp`,
+  category: "69",
+  alt: `Bangalore Chapter Alumni Meet image ${i + 1}`,
+}));
+
+const designThinkingImages = Array.from({ length: 5 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/design-thinking/${i + 1}.webp`,
+  category: "70",
+  alt: `Design Thinking Activity image ${i + 1}`,
+}));
+
+const sustainableBusinessIdeasImages = Array.from({ length: 6 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/sustainable-business-ideas/${i + 1}.webp`,
+  category: "71",
+  alt: `Sustainable Business Ideas Presentations image ${i + 1}`,
+}));
+
+const managementGamesImages = Array.from({ length: 6 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/management-games/${i + 1}.webp`,
+  category: "72",
+  alt: `Lessons from Management Games image ${i + 1}`,
+}));
+
+const ikeaVisitImages = Array.from({ length: 1 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/ikea-visit/${i + 1}.webp`,
+  category: "73",
+  alt: `Visit to IKEA image ${i + 1}`,
+}));
+
+const idbiBankingOrientationImages = Array.from({ length: 8 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/idbi-banking-orientation/${i + 1}.webp`,
+  category: "74",
+  alt: `Two-Day Banking Orientation Programme at IDBI Centre for Excellence in Banking and Finance (ICBF) image ${i + 1}`,
+}));
+
+const campusToCorporateLakshmiAparnaImages = Array.from({ length: 2 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/campus-to-corporate-lakshmi-aparna/${i + 1}.webp`,
+  category: "75",
+  alt: `Campus to Corporate session by Ms. Lakshmi Aparna Pendyala, HR Expert image ${i + 1}`,
+}));
+
+const guestTalkSrinivasKoppoluImages = Array.from({ length: 3 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/guest-talk-srinivas-koppolu/${i + 1}.webp`,
+  category: "76",
+  alt: `Guest Talk by Mr. Srinivas Koppolu, Founder and Strategic Advisor, Northward Global Ltd. image ${i + 1}`,
+}));
+
+const finxMouImages = Array.from({ length: 2 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/finx-mou/${i + 1}.webp`,
+  category: "77",
+  alt: `MoU Signing Ceremony with FINX image ${i + 1}`,
+}));
+
+const corporateValuationWorkshopImages = Array.from({ length: 5 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/corporate-valuation-workshop/${i + 1}.webp`,
+  category: "78",
+  alt: `Workshop on Corporate Valuation image ${i + 1}`,
+}));
+
+const studentClubActivitiesImages = Array.from({ length: 3 }, (_, i) => ({
+  id: i + 1,
+  src: `/studentslife/life-at-ssim/student-club-activities/${i + 1}.webp`,
+  category: "79",
+  alt: `Students Club Activities image ${i + 1}`,
+}));
+
 const snatak31stImages = [
   "1.webp",
   "2.webp",
@@ -1074,6 +1242,18 @@ const studentAchievementImages = industryData.flatMap((achievement) => {
 
 // Combined gallery items
 const galleryItems = [
+  ...sneha2026Images,
+  ...bangaloreAlumniMeetImages,
+  ...designThinkingImages,
+  ...sustainableBusinessIdeasImages,
+  ...managementGamesImages,
+  ...ikeaVisitImages,
+  ...idbiBankingOrientationImages,
+  ...campusToCorporateLakshmiAparnaImages,
+  ...guestTalkSrinivasKoppoluImages,
+  ...finxMouImages,
+  ...corporateValuationWorkshopImages,
+  ...studentClubActivitiesImages,
   ...snatak31stImages,
   ...bathukammaDandiyaImages,
   ...badmintonTournamentImages,

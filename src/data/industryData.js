@@ -73,7 +73,20 @@ const bsmartCanvasGallery = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(
   (number) => `/studentslife/student-achievements/bsmart-canvas/bsmart-canvas-${String(number).padStart(2, "0")}.jpeg`,
 );
 
+const nflqGallery = [1, 2, 3].map(
+  (number) => `/studentslife/student-achievements/nflq-2026/nflq-2026-0${number}.webp`,
+);
+
 export const industryData = [
+  {
+    id: 14,
+    image: nflqGallery[0],
+    category: "education",
+    title: "SSIM Students Participate in NFLQ 2026 National Grand Finale",
+    tags: ["NFLQ", "NISM", "Financial Literacy", "Student Achievement"],
+    description: `Vankadari Sai Likhita (PGDM) and Rashmi Giri Goswamy (PGDM–BIFS) from the PGDM Batch 2025–27 represented SSIM at the NFLQ 2026 National Grand Finale, held at the NISM Campus, Patalganga.`,
+    gallery: nflqGallery,
+  },
   {
     id: 13,
     image: yuvaSammelanMainImage,
